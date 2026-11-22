@@ -1,0 +1,22 @@
+extracao | stg.cliente | 200 | 200
+extracao | stg.loja | 5 | 5
+extracao | stg.produto | 122 | 122
+extracao | stg.venda | 2000 | 2000
+extracao | stg.item_venda | 4152 | 4152
+transformacao | stg (todas) |  | 6479
+dimensao | dw.dim_tempo | 1 | 2558
+dimensao | dw.dim_pagamento | 1 | 5
+dimensao | dw.dim_cliente (SCD2) | 1 | 201
+dimensao | dw_fn.dim_tempo | 1 | 2558
+dimensao | dw_fn.dim_pagamento | 1 | 5
+dimensao | dw_fn.dim_cliente (SCD2) | 1 | 201
+dimensao | dw.dim_produto | 1 | 123
+dimensao | dw.dim_loja | 1 | 6
+dimensao | dw_fn.dim_departamento | 1 | 4
+dimensao | dw_fn.dim_categoria | 1 | 12
+dimensao | dw_fn.dim_produto | 1 | 123
+dimensao | dw_fn.dim_estado | 1 | 4
+dimensao | dw_fn.dim_cidade | 1 | 5
+dimensao | dw_fn.dim_loja | 1 | 6
+fato | dw.fato_venda | 0 | 4152
+fato | dw_fn.fato_venda | 0 | 4152
