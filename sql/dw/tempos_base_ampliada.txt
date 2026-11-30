@@ -1,0 +1,4 @@
+farmacia_escala linhas no fato: 419352
+OLTP (5 junções)             mediana=  337.90 ms  min=  301.27  max=  382.28
+Estrela (3 junções)          mediana=  150.41 ms  min=  141.25  max=  165.78
+Floco de neve (7 junções)    mediana=  211.20 ms  min=  198.51  max=  228.01

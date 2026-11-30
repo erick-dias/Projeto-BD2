@@ -1,0 +1,4 @@
+farmacia_e3 linhas no fato: 4152
+OLTP (5 junções)             mediana=    5.71 ms  min=    5.48  max=    7.38
+Estrela (3 junções)          mediana=    2.52 ms  min=    2.48  max=    3.36
+Floco de neve (7 junções)    mediana=    8.29 ms  min=    5.64  max=    8.50

@@ -1,0 +1,179 @@
+ ano  | trimestre | mes |  total   
+------+-----------+-----+----------
+ 2024 |         4 |  11 |  1518.89
+ 2024 |         4 |  12 |  3464.72
+ 2024 |         4 |     |  4983.61
+ 2024 |           |     |  4983.61
+ 2025 |         1 |   1 |  4563.11
+ 2025 |         1 |   2 |  3576.55
+ 2025 |         1 |   3 |  4170.94
+ 2025 |         1 |     | 12310.60
+ 2025 |         2 |   4 |  3915.74
+ 2025 |         2 |   5 |  3389.66
+ 2025 |         2 |   6 |  3202.02
+ 2025 |         2 |     | 10507.42
+ 2025 |         3 |   7 |  3384.85
+ 2025 |         3 |   8 |  3230.68
+ 2025 |         3 |   9 |  3505.73
+ 2025 |         3 |     | 10121.26
+ 2025 |         4 |  10 |  4067.09
+ 2025 |         4 |  11 |  3347.28
+ 2025 |         4 |  12 |  3556.23
+ 2025 |         4 |     | 10970.60
+ 2025 |           |     | 43909.88
+ 2026 |         1 |   1 |  3108.74
+ 2026 |         1 |   2 |  3526.78
+ 2026 |         1 |   3 |  3683.34
+ 2026 |         1 |     | 10318.86
+ 2026 |         2 |   4 |  3567.37
+ 2026 |         2 |   5 |  4160.51
+ 2026 |         2 |   6 |  3295.81
+ 2026 |         2 |     | 11023.69
+ 2026 |         3 |   7 |  3282.57
+ 2026 |         3 |   8 |  4496.69
+ 2026 |         3 |   9 |  4397.97
+ 2026 |         3 |     | 12177.23
+ 2026 |         4 |  10 |  3425.49
+ 2026 |         4 |  11 |  1529.68
+ 2026 |         4 |     |  4955.17
+ 2026 |           |     | 38474.95
+      |           |     | 87368.44
+(38 rows)
+
+      departamento       | estado |  total   
+-------------------------+--------+----------
+ Higiene e Beleza        | BA     | 16553.88
+ Higiene e Beleza        | PE     |  6344.55
+ Higiene e Beleza        | SE     |  5964.07
+ Higiene e Beleza        |        | 28862.50
+ Medicamentos            | BA     | 24161.95
+ Medicamentos            | PE     |  8038.69
+ Medicamentos            | SE     |  8048.45
+ Medicamentos            |        | 40249.09
+ Vitaminas e Suplementos | BA     | 10905.92
+ Vitaminas e Suplementos | PE     |  3659.29
+ Vitaminas e Suplementos | SE     |  3691.64
+ Vitaminas e Suplementos |        | 18256.85
+                         | BA     | 51621.75
+                         | PE     | 18042.53
+                         | SE     | 17704.16
+                         |        | 87368.44
+(16 rows)
+
+ ano  | trimestre | mes | nome_mes |  total  
+------+-----------+-----+----------+---------
+ 2025 |         4 |  10 | Outubro  | 4067.09
+ 2025 |         4 |  11 | Novembro | 3347.28
+ 2025 |         4 |  12 | Dezembro | 3556.23
+(3 rows)
+
+      departamento       |  categoria  |          produto          | qtd |  total  
+-------------------------+-------------+---------------------------+-----+---------
+ Vitaminas e Suplementos | Suplementos | Creatina Referencia       |  16 | 1424.00
+ Vitaminas e Suplementos | Suplementos | Omega 3 Referencia        |  27 | 1292.42
+ Vitaminas e Suplementos | Suplementos | Melatonina Generico       |  57 | 1206.56
+ Vitaminas e Suplementos | Suplementos | Creatina Generico         |  19 | 1059.80
+ Vitaminas e Suplementos | Suplementos | Colageno Referencia       |  15 |  944.64
+ Vitaminas e Suplementos | Suplementos | Melatonina Referencia     |  26 |  850.41
+ Vitaminas e Suplementos | Suplementos | Colageno Generico         |  19 |  784.99
+ Vitaminas e Suplementos | Suplementos | Calcio Referencia         |  22 |  625.53
+ Vitaminas e Suplementos | Suplementos | Magnesio Referencia       |  14 |  473.90
+ Vitaminas e Suplementos | Suplementos | Magnesio Generico         |  17 |  366.72
+ Vitaminas e Suplementos | Suplementos | Calcio Generico           |  15 |  275.59
+ Vitaminas e Suplementos | Suplementos | Omega 3 Generico          |   8 |  259.52
+ Vitaminas e Suplementos | Vitaminas   | Vitamina C Generico       | 288 | 2919.17
+ Vitaminas e Suplementos | Vitaminas   | Vitamina C Referencia     | 138 | 2141.40
+ Vitaminas e Suplementos | Vitaminas   | Complexo B Referencia     |  28 |  637.33
+ Vitaminas e Suplementos | Vitaminas   | Polivitaminico Referencia |  13 |  546.00
+ Vitaminas e Suplementos | Vitaminas   | Vitamina B12 Referencia   |  17 |  468.16
+ Vitaminas e Suplementos | Vitaminas   | Vitamina D Referencia     |  10 |  399.00
+ Vitaminas e Suplementos | Vitaminas   | Vitamina D Generico       |  15 |  382.35
+ Vitaminas e Suplementos | Vitaminas   | Polivitaminico Generico   |  13 |  344.53
+ Vitaminas e Suplementos | Vitaminas   | Vitamina B12 Generico     |  14 |  249.34
+ Vitaminas e Suplementos | Vitaminas   | Acido Folico Generico     |  28 |  233.91
+ Vitaminas e Suplementos | Vitaminas   | Complexo B Generico       |  14 |  209.30
+ Vitaminas e Suplementos | Vitaminas   | Acido Folico Referencia   |  13 |  162.28
+(24 rows)
+
+ ano  |         loja          |  total  
+------+-----------------------+---------
+ 2024 | Farmacia Barra        |  484.52
+ 2024 | Farmacia Feira Centro |  484.47
+ 2024 | Farmacia Pituba       |  463.04
+ 2024 | Farmacia Atalaia      |  449.37
+ 2024 | Farmacia Boa Viagem   |  384.61
+ 2025 | Farmacia Pituba       | 4454.67
+ 2025 | Farmacia Feira Centro | 4053.87
+ 2025 | Farmacia Atalaia      | 3838.85
+ 2025 | Farmacia Boa Viagem   | 3677.19
+ 2025 | Farmacia Barra        | 3573.30
+ 2026 | Farmacia Boa Viagem   | 3976.89
+ 2026 | Farmacia Barra        | 3930.60
+ 2026 | Farmacia Feira Centro | 3773.72
+ 2026 | Farmacia Atalaia      | 3760.23
+ 2026 | Farmacia Pituba       | 2943.76
+(15 rows)
+
+ ano  | trimestre |      departamento       |  total  
+------+-----------+-------------------------+---------
+ 2024 |         4 | Higiene e Beleza        | 1031.17
+ 2024 |         4 | Medicamentos            | 1432.03
+ 2024 |         4 | Vitaminas e Suplementos |  523.09
+ 2025 |         1 | Higiene e Beleza        | 1928.67
+ 2025 |         1 | Medicamentos            | 3418.00
+ 2025 |         1 | Vitaminas e Suplementos | 1675.47
+ 2025 |         2 | Higiene e Beleza        | 1979.74
+ 2025 |         2 | Medicamentos            | 2885.07
+ 2025 |         2 | Vitaminas e Suplementos | 1361.75
+ 2025 |         3 | Higiene e Beleza        | 2220.18
+ 2025 |         3 | Medicamentos            | 2464.90
+ 2025 |         3 | Vitaminas e Suplementos | 1672.18
+ 2025 |         4 | Higiene e Beleza        | 2293.95
+ 2025 |         4 | Medicamentos            | 3313.87
+ 2025 |         4 | Vitaminas e Suplementos | 1190.23
+ 2026 |         1 | Higiene e Beleza        | 1776.58
+ 2026 |         1 | Medicamentos            | 2994.13
+ 2026 |         1 | Vitaminas e Suplementos |  947.55
+ 2026 |         2 | Higiene e Beleza        | 1969.14
+ 2026 |         2 | Medicamentos            | 2842.60
+ 2026 |         2 | Vitaminas e Suplementos | 1165.80
+ 2026 |         3 | Higiene e Beleza        | 2457.90
+ 2026 |         3 | Medicamentos            | 3441.44
+ 2026 |         3 | Vitaminas e Suplementos | 1955.26
+ 2026 |         4 | Higiene e Beleza        |  896.55
+ 2026 |         4 | Medicamentos            | 1369.91
+ 2026 |         4 | Vitaminas e Suplementos |  414.59
+(27 rows)
+
+   departamento   | estado |  total   | qtd  
+------------------+--------+----------+------
+ Higiene e Beleza | BA     | 15522.71 |  927
+ Higiene e Beleza | PE     |  6167.01 |  322
+ Medicamentos     | BA     | 22729.92 | 1533
+ Medicamentos     | PE     |  7654.08 |  502
+(4 rows)
+
+  tarja   | forma_pagamento |  total  | itens 
+----------+-----------------+---------+-------
+ PRETA    | CARTAO_CREDITO  |  181.96 |    11
+ PRETA    | PIX             |  214.50 |    11
+ VERMELHA | CARTAO_CREDITO  | 1616.08 |    72
+ VERMELHA | PIX             | 1833.89 |    75
+(4 rows)
+
+         loja          |   pix   | credito | debito  | dinheiro 
+-----------------------+---------+---------+---------+----------
+ Farmacia Atalaia      | 7097.85 | 4449.80 | 3889.88 |  2266.63
+ Farmacia Barra        | 6056.55 | 5532.71 | 2907.25 |  2578.57
+ Farmacia Boa Viagem   | 6041.83 | 4779.44 | 4210.26 |  3011.00
+ Farmacia Feira Centro | 5906.82 | 4595.95 | 4003.95 |  2341.58
+ Farmacia Pituba       | 6586.76 | 5396.15 | 3000.03 |  2715.43
+(5 rows)
+
+      departamento       |  tri_1  |  tri_2  |  tri_3  |  tri_4  
+-------------------------+---------+---------+---------+---------
+ Higiene e Beleza        | 3676.16 | 3624.19 | 3738.35 | 3464.09
+ Medicamentos            | 5612.40 | 4686.27 | 3983.40 | 5315.81
+ Vitaminas e Suplementos | 3022.04 | 2196.96 | 2399.51 | 2190.70
+(3 rows)
+
