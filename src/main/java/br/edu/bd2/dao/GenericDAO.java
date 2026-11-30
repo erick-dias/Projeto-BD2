@@ -1,13 +1,9 @@
 package br.edu.bd2.dao;
 
-import java.util.List;
 import javax.persistence.EntityManager;
 import javax.persistence.EntityTransaction;
 
-/**
- * DAO generico com CRUD. Cada operacao abre seu proprio EntityManager e controla
- * a transacao (commit em caso de sucesso, rollback em caso de erro).
- */
+/** CRUD generico; cada operacao usa seu proprio EntityManager e transacao. */
 public class GenericDAO<T, ID> {
 
     private final Class<T> classe;
@@ -16,7 +12,6 @@ public class GenericDAO<T, ID> {
         this.classe = classe;
     }
 
-    /** Insere (persist). Preenche o id da instancia recebida. */
     public T salvar(T entidade) {
         EntityManager em = JPAUtil.criarEntityManager();
         EntityTransaction tx = em.getTransaction();
@@ -35,7 +30,6 @@ public class GenericDAO<T, ID> {
         }
     }
 
-    /** Atualiza (merge) uma entidade destacada e devolve a instancia gerenciada. */
     public T atualizar(T entidade) {
         EntityManager em = JPAUtil.criarEntityManager();
         EntityTransaction tx = em.getTransaction();
@@ -63,16 +57,6 @@ public class GenericDAO<T, ID> {
         }
     }
 
-    public List<T> listarTodos() {
-        EntityManager em = JPAUtil.criarEntityManager();
-        try {
-            return em.createQuery("SELECT e FROM " + classe.getSimpleName() + " e", classe).getResultList();
-        } finally {
-            em.close();
-        }
-    }
-
-    /** Remove pelo id. Retorna false se nao existir. */
     public boolean remover(ID id) {
         EntityManager em = JPAUtil.criarEntityManager();
         EntityTransaction tx = em.getTransaction();

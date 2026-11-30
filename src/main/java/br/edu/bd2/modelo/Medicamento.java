@@ -32,7 +32,6 @@ public class Medicamento {
 
     private BigDecimal preco;
 
-    /** Gravado como texto (EnumType.STRING) para nao quebrar se a ordem do enum mudar. */
     @Enumerated(EnumType.STRING)
     private Tarja tarja;
 
@@ -64,9 +63,4 @@ public class Medicamento {
     public void setLaboratorio(Laboratorio laboratorio) { this.laboratorio = laboratorio; }
     public List<PrincipioAtivo> getPrincipiosAtivos() { return principiosAtivos; }
     public void setPrincipiosAtivos(List<PrincipioAtivo> principiosAtivos) { this.principiosAtivos = principiosAtivos; }
-
-    @Override
-    public String toString() {
-        return "Medicamento[id=" + id + ", nome=" + nome + ", preco=" + preco + ", tarja=" + tarja + "]";
-    }
 }

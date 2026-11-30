@@ -8,7 +8,6 @@ import javax.persistence.GenerationType;
 import javax.persistence.Id;
 import javax.persistence.OneToMany;
 
-/** Topo da hierarquia de produtos (Departamento > Categoria > Medicamento). */
 @Entity
 public class Departamento {
 

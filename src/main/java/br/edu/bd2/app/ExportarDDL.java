@@ -5,11 +5,7 @@ import java.util.HashMap;
 import java.util.Map;
 import javax.persistence.Persistence;
 
-/**
- * Gera o script DDL do OLTP em sql/01_ddl_oltp.sql a partir das entidades
- * (JPA 2.1 schema generation, executado pelo Hibernate).
- * mvn compile exec:java -Dexec.mainClass=br.edu.bd2.app.ExportarDDL
- */
+/** Gera sql/01_ddl_oltp.sql a partir das entidades. */
 public class ExportarDDL {
 
     public static void main(String[] args) {

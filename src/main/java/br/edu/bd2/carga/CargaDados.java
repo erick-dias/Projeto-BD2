@@ -28,16 +28,9 @@ import javax.persistence.EntityManager;
 import javax.persistence.EntityTransaction;
 
 /**
- * Carga de dados realistas: 5 lojas, 30 funcionarios, 200 clientes, 122 medicamentos
- * e 2.000 vendas distribuidas em 2 anos (16/11/2024 a 14/11/2026).
- *
- * A carga embute padroes de proposito, para o DW ter o que mostrar:
- *  - antigripal comprado junto com vitamina C (regra de associacao);
- *  - clientes 0..29 compram anti-hipertensivo de forma recorrente;
- *  - ansioliticos tarja preta sempre com receita (1:1 Venda-Receita);
- *  - protetor solar + repelente juntos.
- * Execute com:  mvn compile exec:java -Dexec.mainClass=br.edu.bd2.carga.CargaDados
- * Use o argumento "--reset" para apagar tudo e recarregar.
+ * Popula o OLTP (use --reset para apagar e recarregar). Padroes embutidos de proposito:
+ * antigripal + vitamina C, clientes 0..29 hipertensos recorrentes,
+ * tarja preta sempre com receita, protetor solar + repelente.
  */
 public class CargaDados {
 
@@ -107,7 +100,6 @@ public class CargaDados {
         "Analgesicos", "Antibioticos", "Antigripais", "Anti-hipertensivos", "Anti-inflamatorios",
         "Antialergicos", "Controlados", "Vitaminas", "Suplementos", "Higiene Pessoal", "Dermocosmeticos"
     };
-    // departamento de cada categoria
     private static final int[] DEPTO_DA_CATEGORIA = {0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2};
     private static final String[] DEPARTAMENTOS = {"Medicamentos", "Vitaminas e Suplementos", "Higiene e Beleza"};
 
@@ -199,8 +191,6 @@ public class CargaDados {
         em.flush();
     }
 
-    // ---------------------------------------------------------------- lojas / funcionarios
-
     private void criarLojasEFuncionarios() {
         int cpfSeq = 900000;
         for (int i = 0; i < LOJAS.length; i++) {
@@ -229,8 +219,6 @@ public class CargaDados {
             funcionariosPorLoja.put(loja.getId(), equipe);
         }
     }
-
-    // ---------------------------------------------------------------- catalogo
 
     private void criarCatalogo() {
         List<Departamento> deptos = new ArrayList<>();
@@ -288,8 +276,6 @@ public class CargaDados {
         }
     }
 
-    // ---------------------------------------------------------------- clientes
-
     private void criarClientes() {
         for (int i = 0; i < QTD_CLIENTES; i++) {
             Cliente c = new Cliente();
@@ -308,8 +294,6 @@ public class CargaDados {
             clientes.add(c);
         }
     }
-
-    // ---------------------------------------------------------------- vendas
 
     private void criarVendas() {
         long dias = ChronoUnit.DAYS.between(DATA_INICIAL, DATA_FINAL);
@@ -391,7 +375,6 @@ public class CargaDados {
     }
 
     private void adicionar(Venda venda, String base, int quantidade) {
-        // generico (65%) ou referencia (35%)
         String nome = base + (rnd.nextDouble() < 0.65 ? " Generico" : " Referencia");
         for (ItemVenda it : venda.getItens()) { // nao repete o mesmo produto na venda
             if (it.getMedicamento().getNome().startsWith(base + " ")) {

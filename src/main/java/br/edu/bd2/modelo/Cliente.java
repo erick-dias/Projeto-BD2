@@ -14,7 +14,6 @@ public class Cliente extends Pessoa {
 
     private LocalDate dataCadastro;
 
-    /** LAZY: um cliente pode ter centenas de vendas; so carregamos sob demanda. */
     @OneToMany(mappedBy = "cliente", fetch = FetchType.LAZY)
     private List<Venda> vendas = new ArrayList<>();
 

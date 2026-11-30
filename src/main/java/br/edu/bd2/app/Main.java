@@ -15,11 +15,9 @@ import br.edu.bd2.modelo.FormaPagamento;
 import br.edu.bd2.modelo.Venda;
 import java.math.BigDecimal;
 import java.time.LocalDate;
-import java.util.List;
 import java.util.Scanner;
 import javax.persistence.EntityManager;
 
-/** Interface de console: CRUD de Cliente e Medicamento, cadastro de venda e demonstracao das consultas. */
 public class Main {
 
     private static final Scanner in = new Scanner(System.in);
@@ -54,8 +52,6 @@ public class Main {
             JPAUtil.fechar();
         }
     }
-
-    // ------------------------------------------------------------ clientes
 
     private static void menuClientes() {
         System.out.println("\n[Clientes] 1-Listar (pagina)  2-Cadastrar  3-Alterar  4-Remover");
@@ -101,8 +97,6 @@ public class Main {
         }
     }
 
-    // ------------------------------------------------------------ medicamentos
-
     private static void menuMedicamentos() {
         System.out.println("\n[Medicamentos] 1-Listar por tarja  2-Cadastrar  3-Alterar preco  4-Remover");
         int op = lerInt("Opcao: ");
@@ -140,8 +134,6 @@ public class Main {
             }
         }
     }
-
-    // ------------------------------------------------------------ venda
 
     private static void cadastrarVenda() {
         EntityManager em = JPAUtil.criarEntityManager();
@@ -183,8 +175,6 @@ public class Main {
             em.close();
         }
     }
-
-    // ------------------------------------------------------------ consultas
 
     private static void demonstrarConsultas() {
         EntityManager em = JPAUtil.criarEntityManager();
@@ -231,8 +221,6 @@ public class Main {
             em.close();
         }
     }
-
-    // ------------------------------------------------------------ entrada
 
     private static String lerTexto(String msg) {
         System.out.print(msg);

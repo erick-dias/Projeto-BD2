@@ -4,10 +4,7 @@ import org.hibernate.boot.model.naming.Identifier;
 import org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl;
 import org.hibernate.engine.jdbc.env.spi.JdbcEnvironment;
 
-/**
- * Gera nomes fisicos em snake_case (ItemVenda -> item_venda, dataVenda -> data_venda),
- * o que deixa o DDL legivel e facilita escrever o ETL em SQL puro (sem aspas).
- */
+/** ItemVenda -> item_venda, dataVenda -> data_venda. */
 public class SnakeCaseNamingStrategy extends PhysicalNamingStrategyStandardImpl {
 
     private static final long serialVersionUID = 1L;

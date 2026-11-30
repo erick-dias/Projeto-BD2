@@ -9,7 +9,6 @@ import javax.persistence.Id;
 import javax.persistence.JoinColumn;
 import javax.persistence.OneToOne;
 
-/** Receita medica exigida na venda de medicamento controlado (1:1 com Venda). */
 @Entity
 public class Receita {
 
@@ -23,7 +22,6 @@ public class Receita {
 
     private LocalDate dataEmissao;
 
-    /** Dono da relacao: a FK venda_id fica nesta tabela. */
     @OneToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "venda_id", unique = true)
     private Venda venda;

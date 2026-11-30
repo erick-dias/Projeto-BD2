@@ -17,7 +17,6 @@ public class PrincipioAtivo {
 
     private String nome;
 
-    /** Lado inverso do @ManyToMany; a tabela de juncao pertence a Medicamento. */
     @ManyToMany(mappedBy = "principiosAtivos")
     private List<Medicamento> medicamentos = new ArrayList<>();
 

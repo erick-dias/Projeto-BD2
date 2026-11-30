@@ -31,7 +31,6 @@ public class Venda {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    /** java.time e suportado nativamente pelo Hibernate 5.2 (coluna DATE). */
     private LocalDate dataVenda;
 
     @Enumerated(EnumType.STRING)
@@ -51,18 +50,13 @@ public class Venda {
     @JoinColumn(name = "loja_id")
     private Loja loja;
 
-    /**
-     * Lado inverso da relacao bidirecional. cascade ALL + orphanRemoval: os itens
-     * nao existem sem a venda (composicao), entao persistir/remover a venda age nos itens.
-     */
     @OneToMany(mappedBy = "venda", cascade = CascadeType.ALL, orphanRemoval = true)
     private List<ItemVenda> itens = new ArrayList<>();
 
-    /** Lado inverso do 1:1; so existe para venda de medicamento controlado. */
     @OneToOne(mappedBy = "venda", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
     private Receita receita;
 
-    /** Mantem os dois lados da associacao consistentes e acumula o total. */
+    // mantem os dois lados da associacao e acumula o total
     public void adicionarItem(ItemVenda item) {
         item.setVenda(this);
         itens.add(item);
@@ -93,9 +87,4 @@ public class Venda {
     public void setLoja(Loja loja) { this.loja = loja; }
     public List<ItemVenda> getItens() { return itens; }
     public void setItens(List<ItemVenda> itens) { this.itens = itens; }
-
-    @Override
-    public String toString() {
-        return "Venda[id=" + id + ", data=" + dataVenda + ", total=" + valorTotal + "]";
-    }
 }

@@ -8,11 +8,6 @@ import javax.persistence.Id;
 import javax.persistence.Inheritance;
 import javax.persistence.InheritanceType;
 
-/**
- * Raiz da hierarquia. Estrategia JOINED: uma tabela por classe, sem colunas
- * nulas das subclasses (ao contrario de SINGLE_TABLE) e com restricoes NOT NULL
- * preservadas; o custo e um JOIN a mais ao consultar subclasses.
- */
 @Entity
 @Inheritance(strategy = InheritanceType.JOINED)
 public abstract class Pessoa {
@@ -40,9 +35,4 @@ public abstract class Pessoa {
     public void setEmail(String email) { this.email = email; }
     public Endereco getEndereco() { return endereco; }
     public void setEndereco(Endereco endereco) { this.endereco = endereco; }
-
-    @Override
-    public String toString() {
-        return getClass().getSimpleName() + "[id=" + id + ", nome=" + nome + "]";
-    }
 }

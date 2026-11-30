@@ -21,7 +21,6 @@ public class Loja {
     @Embedded
     private Endereco endereco;
 
-    /** LAZY (padrao de colecoes) e sem cascade: funcionarios tem ciclo de vida proprio. */
     @OneToMany(mappedBy = "loja")
     private List<Funcionario> funcionarios = new ArrayList<>();
 
@@ -38,9 +37,4 @@ public class Loja {
     public void setFuncionarios(List<Funcionario> funcionarios) { this.funcionarios = funcionarios; }
     public List<Venda> getVendas() { return vendas; }
     public void setVendas(List<Venda> vendas) { this.vendas = vendas; }
-
-    @Override
-    public String toString() {
-        return "Loja[id=" + id + ", nome=" + nome + "]";
-    }
 }

@@ -9,7 +9,7 @@ import java.time.LocalDate;
 import java.util.List;
 import javax.persistence.EntityManager;
 
-/** As 10 consultas JPQL da Entrega 1 (2 delas sao @NamedQuery). */
+/** As 10 consultas JPQL da Entrega 1. */
 public class ConsultasJPQL {
 
     private final EntityManager em;
@@ -18,7 +18,7 @@ public class ConsultasJPQL {
         this.em = em;
     }
 
-    /** 1. Vendas de uma loja em um periodo: JOIN + parametros nomeados. */
+    // 1. JOIN + parametros nomeados
     public List<Venda> vendasDaLojaNoPeriodo(Long lojaId, LocalDate inicio, LocalDate fim) {
         return em.createQuery(
                 "SELECT v FROM Venda v JOIN v.loja l "
@@ -30,7 +30,7 @@ public class ConsultasJPQL {
             .getResultList();
     }
 
-    /** 2. Venda com itens e medicamentos em uma unica ida ao banco: JOIN FETCH (evita N+1). */
+    // 2. JOIN FETCH
     public Venda vendaComItens(Long vendaId) {
         return em.createQuery(
                 "SELECT DISTINCT v FROM Venda v "
@@ -40,7 +40,7 @@ public class ConsultasJPQL {
             .getSingleResult();
     }
 
-    /** 3. Faturamento por loja acima de um minimo: GROUP BY / HAVING. */
+    // 3. GROUP BY / HAVING
     public List<Object[]> faturamentoPorLojaAcimaDe(BigDecimal minimo) {
         return em.createQuery(
                 "SELECT l.nome, SUM(v.valorTotal) FROM Venda v JOIN v.loja l "
@@ -50,7 +50,7 @@ public class ConsultasJPQL {
             .getResultList();
     }
 
-    /** 4. Medicamentos com preco acima da media da propria categoria: subconsulta. */
+    // 4. Subconsulta
     public List<Medicamento> medicamentosAcimaDaMediaDaCategoria() {
         return em.createQuery(
                 "SELECT m FROM Medicamento m WHERE m.preco > "
@@ -59,21 +59,21 @@ public class ConsultasJPQL {
             .getResultList();
     }
 
-    /** 5. Total gasto por cliente: @NamedQuery Venda.totalGastoPorCliente. */
+    // 5. @NamedQuery
     public List<Object[]> totalGastoPorCliente(int limite) {
         return em.createNamedQuery("Venda.totalGastoPorCliente", Object[].class)
             .setMaxResults(limite)
             .getResultList();
     }
 
-    /** 6. Medicamentos por tarja: @NamedQuery Medicamento.porTarja (usa o enum). */
+    // 6. @NamedQuery
     public List<Medicamento> medicamentosPorTarja(Tarja tarja) {
         return em.createNamedQuery("Medicamento.porTarja", Medicamento.class)
             .setParameter("tarja", tarja)
             .getResultList();
     }
 
-    /** 7. Listagem de clientes pagina a pagina (paginas iniciam em 0). */
+    // 7. Paginacao (pagina inicia em 0)
     public List<Cliente> clientesPaginado(int pagina, int tamanho) {
         return em.createQuery("SELECT c FROM Cliente c ORDER BY c.nome", Cliente.class)
             .setFirstResult(pagina * tamanho)
@@ -81,7 +81,7 @@ public class ConsultasJPQL {
             .getResultList();
     }
 
-    /** 8. Top N medicamentos mais vendidos: agregacao + ordenacao + setMaxResults. */
+    // 8. Agregacao + ordenacao + limite
     public List<Object[]> topMedicamentosMaisVendidos(int n) {
         return em.createQuery(
                 "SELECT m.nome, SUM(i.quantidade) FROM ItemVenda i JOIN i.medicamento m "
@@ -90,7 +90,7 @@ public class ConsultasJPQL {
             .getResultList();
     }
 
-    /** 9. Clientes que nunca compraram medicamento controlado: NOT EXISTS. */
+    // 9. NOT EXISTS
     public List<Cliente> clientesSemCompraControlada() {
         return em.createQuery(
                 "SELECT c FROM Cliente c WHERE NOT EXISTS "
@@ -99,7 +99,7 @@ public class ConsultasJPQL {
             .getResultList();
     }
 
-    /** 10. Ticket medio por forma de pagamento: AVG. */
+    // 10. AVG
     public List<Object[]> ticketMedioPorFormaPagamento() {
         return em.createQuery(
                 "SELECT v.formaPagamento, AVG(v.valorTotal), COUNT(v) FROM Venda v "

@@ -26,10 +26,7 @@ public class ConsultasCriteria {
         this.em = em;
     }
 
-    /**
-     * C1. Busca de medicamento com filtros opcionais (nome, categoria, tarja, faixa de preco).
-     * Parametros nulos sao ignorados: o WHERE e montado dinamicamente.
-     */
+    // C1. Filtros opcionais (parametro nulo e ignorado)
     public List<Medicamento> buscarMedicamentos(String nome, String categoria, Tarja tarja,
                                                 BigDecimal precoMin, BigDecimal precoMax) {
         CriteriaBuilder cb = em.getCriteriaBuilder();
@@ -58,7 +55,7 @@ public class ConsultasCriteria {
         return em.createQuery(cq).getResultList();
     }
 
-    /** C2. Vendas realizadas por um funcionario em um intervalo de datas (JOIN). */
+    // C2. JOIN + intervalo de datas
     public List<Venda> vendasPorFuncionario(Long funcionarioId, LocalDate inicio, LocalDate fim) {
         CriteriaBuilder cb = em.getCriteriaBuilder();
         CriteriaQuery<Venda> cq = cb.createQuery(Venda.class);
@@ -72,7 +69,7 @@ public class ConsultasCriteria {
         return em.createQuery(cq).getResultList();
     }
 
-    /** C3. Quantidade de vendas por loja (agregacao COUNT + GROUP BY). */
+    // C3. COUNT + GROUP BY
     public List<Object[]> quantidadeDeVendasPorLoja() {
         CriteriaBuilder cb = em.getCriteriaBuilder();
         CriteriaQuery<Object[]> cq = cb.createQuery(Object[].class);

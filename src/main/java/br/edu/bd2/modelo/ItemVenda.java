@@ -9,11 +9,6 @@ import javax.persistence.Id;
 import javax.persistence.JoinColumn;
 import javax.persistence.ManyToOne;
 
-/**
- * Entidade intermediaria Venda x Medicamento. Tem atributos proprios
- * (quantidade, preco, desconto), por isso nao e um @ManyToMany simples.
- * E a origem das medidas da tabela fato do DW (granularidade: 1 item vendido).
- */
 @Entity
 public class ItemVenda {
 
@@ -33,7 +28,7 @@ public class ItemVenda {
 
     private BigDecimal precoUnitario;
 
-    /** Desconto em reais aplicado a linha inteira. */
+    // em reais, sobre a linha inteira
     private BigDecimal desconto = BigDecimal.ZERO;
 
     public ItemVenda() {

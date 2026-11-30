@@ -6,7 +6,6 @@ import javax.persistence.EntityManager;
 import javax.persistence.EntityManagerFactory;
 import javax.persistence.Persistence;
 
-/** Fabrica unica de EntityManager (a EntityManagerFactory e cara e thread-safe). */
 public final class JPAUtil {
 
     public static final String UNIDADE = "farmaciaPU";
@@ -19,11 +18,11 @@ public final class JPAUtil {
     public static synchronized EntityManagerFactory getFactory() {
         if (emf == null) {
             Map<String, Object> props = new HashMap<>();
-            // mvn exec:java -Dbd2.showSql=true  -> mostra o SQL do Hibernate (util na demonstracao)
+            // -Dbd2.showSql=true mostra o SQL gerado
             if (Boolean.getBoolean("bd2.showSql")) {
                 props.put("hibernate.show_sql", "true");
             }
-            // Permite trocar o banco sem editar o XML: -Dbd2.url=... -Dbd2.user=... -Dbd2.password=...
+            // -Dbd2.url / -Dbd2.user / -Dbd2.password sobrescrevem o persistence.xml
             copiar(props, "bd2.url", "javax.persistence.jdbc.url");
             copiar(props, "bd2.user", "javax.persistence.jdbc.user");
             copiar(props, "bd2.password", "javax.persistence.jdbc.password");

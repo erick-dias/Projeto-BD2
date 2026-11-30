@@ -2,7 +2,6 @@ package br.edu.bd2.modelo;
 
 import javax.persistence.Embeddable;
 
-/** Classe embutida (@Embeddable) usada em Pessoa e Loja. */
 @Embeddable
 public class Endereco {
 
@@ -37,9 +36,4 @@ public class Endereco {
     public void setEstado(String estado) { this.estado = estado; }
     public String getCep() { return cep; }
     public void setCep(String cep) { this.cep = cep; }
-
-    @Override
-    public String toString() {
-        return logradouro + ", " + numero + " - " + bairro + ", " + cidade + "/" + estado;
-    }
 }

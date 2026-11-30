@@ -1,7 +1,7 @@
 -- =====================================================================
 -- ENTREGA 2 - Modelo ESTRELA (esquema dw)
 -- Granularidade: um item vendido em uma venda (1 linha de item_venda).
--- Ordem de execucao: 03 -> 04 -> 05 -> 06 -> 07
+-- Ordem de execucao: 03 -> 04 -> 05 -> 06
 -- =====================================================================
 DROP SCHEMA IF EXISTS dw CASCADE;
 CREATE SCHEMA dw;
@@ -35,8 +35,8 @@ CREATE TABLE dw.dim_cliente (
     sk_cliente   SERIAL       PRIMARY KEY,
     id_origem    BIGINT,                          -- chave natural (pessoa.id)
     nome         VARCHAR(120) NOT NULL,
-    cidade       VARCHAR(80)  NOT NULL,           -- SCD 2
-    estado       CHAR(2)      NOT NULL,           -- SCD 2
+    cidade       VARCHAR(80)  NOT NULL,
+    estado       CHAR(2)      NOT NULL,
     data_inicio  DATE         NOT NULL,
     data_fim     DATE,                            -- NULL = versao em vigor
     atual        BOOLEAN      NOT NULL DEFAULT TRUE
@@ -77,10 +77,10 @@ CREATE TABLE dw.fato_venda (
     sk_loja        INT           NOT NULL REFERENCES dw.dim_loja,
     sk_pagamento   INT           NOT NULL REFERENCES dw.dim_pagamento,
     id_venda       BIGINT        NOT NULL,         -- dimensao degenerada
-    quantidade     INT           NOT NULL,         -- medida
-    valor_bruto    NUMERIC(12,2) NOT NULL,         -- medida
-    desconto       NUMERIC(12,2) NOT NULL,         -- medida
-    valor_liquido  NUMERIC(12,2) NOT NULL          -- medida
+    quantidade     INT           NOT NULL,
+    valor_bruto    NUMERIC(12,2) NOT NULL,
+    desconto       NUMERIC(12,2) NOT NULL,
+    valor_liquido  NUMERIC(12,2) NOT NULL
 );
 CREATE INDEX ix_dw_fato_tempo     ON dw.fato_venda (sk_tempo);
 CREATE INDEX ix_dw_fato_produto   ON dw.fato_venda (sk_produto);
