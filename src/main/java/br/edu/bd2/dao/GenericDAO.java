@@ -1,5 +1,6 @@
 package br.edu.bd2.dao;
 
+import java.util.List;
 import javax.persistence.EntityManager;
 import javax.persistence.EntityTransaction;
 
@@ -52,6 +53,15 @@ public class GenericDAO<T, ID> {
         EntityManager em = JPAUtil.criarEntityManager();
         try {
             return em.find(classe, id);
+        } finally {
+            em.close();
+        }
+    }
+
+    public List<T> listarTodos() {
+        EntityManager em = JPAUtil.criarEntityManager();
+        try {
+            return em.createQuery("SELECT e FROM " + classe.getSimpleName() + " e", classe).getResultList();
         } finally {
             em.close();
         }
