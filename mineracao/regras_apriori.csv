@@ -1,0 +1,11 @@
+antecedente,consequente,suporte,confianca,lift
+Cetirizina,Hidratante,0.0325,0.7647,8.2226
+Repelente,Protetor Solar,0.121,0.9344,7.0785
+Protetor Solar,Repelente,0.121,0.9167,7.0785
+Hidroclorotiazida,Losartana,0.073,0.8391,5.1955
+Paracetamol,Vitamina C,0.0875,0.8974,4.3042
+Benegrip,Vitamina C,0.037,0.8315,3.9878
+Resfenol,Vitamina C,0.047,0.8246,3.9547
+Coristina,Vitamina C,0.043,0.8037,3.8549
+Sinutab,Vitamina C,0.038,0.7755,3.7195
+Naldecon,Vitamina C,0.0365,0.7019,3.3665

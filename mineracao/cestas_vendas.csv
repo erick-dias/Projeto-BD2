@@ -1,0 +1,4146 @@
+venda,produto
+1,Anlodipino
+1,Desloratadina
+1,Vitamina D
+2,Creme Dental
+2,Shampoo
+3,Cetirizina
+3,Hidratante
+4,Sabonete
+4,Shampoo
+5,Hidratante
+5,Loratadina
+6,Creatina
+6,Desodorante
+7,Protetor Solar
+7,Repelente
+8,Shampoo
+9,Vick Xarope
+10,Cefalexina
+10,Ciprofloxacino
+10,Creatina
+11,Paracetamol
+11,Sinutab
+11,Vitamina C
+12,Sinutab
+12,Vitamina C
+13,Creme Dental
+13,Fio Dental
+13,Shampoo
+14,Hidroclorotiazida
+14,Losartana
+15,Complexo B
+16,Sinutab
+16,Vitamina C
+17,Naldecon
+17,Vitamina C
+18,Amoxicilina
+18,Hidroclorotiazida
+18,Magnesio
+19,Protetor Solar
+19,Repelente
+20,Protetor Solar
+20,Repelente
+21,Protetor Solar
+21,Repelente
+22,Creatina
+22,Ibuprofeno
+22,Vitamina C
+23,Losartana
+24,Atenolol
+24,Sulfametoxazol
+25,Hidroclorotiazida
+25,Losartana
+26,Naldecon
+26,Paracetamol
+26,Vitamina C
+27,Cetoprofeno
+28,Ciprofloxacino
+29,Sinutab
+29,Vitamina C
+30,Naldecon
+30,Paracetamol
+30,Vitamina C
+31,Naldecon
+31,Vitamina C
+32,Complexo B
+33,Hidroclorotiazida
+33,Losartana
+34,Clonazepam
+34,Melatonina
+35,Hidratante
+35,Loratadina
+36,Fio Dental
+36,Shampoo
+37,Cetirizina
+37,Hidratante
+38,Coristina
+38,Magnesio
+39,Desloratadina
+39,Desodorante
+39,Omega 3
+39,Sabonete Facial
+40,Atenolol
+40,Coristina
+40,Dexclorfeniramina
+40,Naldecon
+41,Losartana
+42,Coristina
+42,Vitamina C
+43,Benegrip
+43,Paracetamol
+43,Vitamina C
+44,Losartana
+45,Desloratadina
+45,Hidratante
+46,Sinutab
+46,Vitamina C
+47,Amoxicilina
+47,Polivitaminico
+47,Sinutab
+47,Vick Xarope
+48,Cefalexina
+48,Colageno
+48,Neosaldina
+48,Sertralina
+49,Cetirizina
+49,Hidratante
+49,Sabonete Facial
+50,Benegrip
+50,Paracetamol
+50,Vitamina C
+51,Paracetamol
+51,Resfenol
+51,Vitamina C
+52,Protetor Solar
+52,Repelente
+53,Cetirizina
+53,Hidratante
+54,Clonazepam
+54,Melatonina
+55,Paracetamol
+56,Protetor Solar
+56,Repelente
+57,Sinutab
+57,Vitamina C
+58,Protetor Solar
+58,Repelente
+59,Alprazolam
+60,Neosaldina
+60,Nimesulida
+60,Repelente
+60,Sabonete
+61,Zolpidem
+62,Naldecon
+62,Paracetamol
+62,Vitamina C
+63,Benegrip
+63,Dorflex
+63,Omega 3
+64,Melatonina
+64,Zolpidem
+65,Vitamina B12
+66,Desloratadina
+66,Hidratante
+67,Dipirona
+67,Sabonete Facial
+68,Losartana
+69,Paracetamol
+69,Sinutab
+69,Vitamina C
+70,Anlodipino
+70,Creme Dental
+71,Protetor Solar
+71,Repelente
+72,Desloratadina
+72,Hidratante
+73,Clonazepam
+73,Melatonina
+74,Paracetamol
+74,Resfenol
+74,Vitamina C
+75,Captopril
+75,Desodorante
+76,Protetor Solar
+76,Repelente
+77,Diazepam
+77,Melatonina
+78,Cetirizina
+78,Hidratante
+79,Losartana
+80,Anlodipino
+80,Captopril
+81,Protetor Solar
+81,Repelente
+82,Cetirizina
+82,Cetoprofeno
+83,Ibuprofeno
+83,Neosaldina
+83,Protetor Solar
+84,Loratadina
+84,Sabonete
+85,Protetor Solar
+85,Repelente
+86,Cetoprofeno
+86,Naproxeno
+86,Polivitaminico
+87,Creme Dental
+87,Desodorante
+87,Sabonete
+88,Protetor Solar
+88,Repelente
+89,Amitriptilina
+89,Naldecon
+90,Creme Dental
+90,Shampoo
+91,Azitromicina
+91,Repelente
+91,Vitamina D
+92,Colageno
+92,Coristina
+93,Benegrip
+93,Paracetamol
+93,Vitamina C
+94,Sinutab
+94,Vitamina C
+95,Hidroclorotiazida
+95,Losartana
+96,Hidroclorotiazida
+96,Losartana
+97,Diazepam
+98,Resfenol
+98,Vitamina C
+99,Creme Dental
+99,Shampoo
+100,Desloratadina
+100,Hidratante
+101,Coristina
+101,Paracetamol
+101,Vitamina C
+102,Creme Dental
+102,Sabonete
+103,Desloratadina
+103,Hidratante
+104,Diclofenaco
+104,Enalapril
+104,Sinutab
+105,Desloratadina
+105,Hidratante
+106,Benegrip
+106,Paracetamol
+106,Vitamina C
+107,Naldecon
+107,Vitamina C
+108,Hidroclorotiazida
+108,Losartana
+109,Naldecon
+109,Paracetamol
+109,Vitamina C
+110,Fexofenadina
+110,Fluoxetina
+111,Hidratante
+111,Loratadina
+112,Alcool em Gel
+112,Dexclorfeniramina
+112,Diclofenaco
+113,Hidroclorotiazida
+113,Losartana
+114,Alcool em Gel
+114,Dexclorfeniramina
+114,Omega 3
+115,Paracetamol
+115,Resfenol
+115,Vitamina C
+116,Hidratante
+116,Loratadina
+117,Ciprofloxacino
+117,Colageno
+117,Enalapril
+117,Resfenol
+118,Sinutab
+118,Vitamina C
+119,Losartana
+120,Protetor Solar
+120,Repelente
+121,Paracetamol
+121,Resfenol
+121,Vitamina C
+122,Hidroclorotiazida
+122,Omega 3
+122,Vitamina B12
+123,Protetor Solar
+123,Repelente
+124,Creme Dental
+124,Sabonete
+125,Losartana
+126,Desodorante
+127,Resfenol
+127,Vitamina C
+128,Enalapril
+128,Omega 3
+128,Paracetamol
+129,Cetoprofeno
+130,Resfenol
+130,Vitamina C
+131,Benegrip
+131,Vitamina C
+132,Hidratante
+132,Loratadina
+133,Amitriptilina
+133,Dorflex
+134,Protetor Solar
+134,Repelente
+135,Losartana
+136,Sinutab
+136,Vitamina C
+137,Hidratante
+137,Loratadina
+137,Polivitaminico
+138,Amitriptilina
+139,Losartana
+140,Colageno
+140,Creme Dental
+141,Dipirona
+141,Melatonina
+141,Omega 3
+142,Hidroclorotiazida
+142,Neosaldina
+143,Clonazepam
+144,Desloratadina
+144,Hidratante
+145,Dexclorfeniramina
+145,Neosaldina
+145,Nimesulida
+146,Desloratadina
+146,Hidratante
+147,Coristina
+147,Paracetamol
+147,Vitamina C
+148,Benegrip
+148,Vitamina C
+149,Losartana
+150,Creme Dental
+150,Fio Dental
+150,Shampoo
+151,Calcio
+151,Captopril
+151,Cetoprofeno
+152,Repelente
+153,Protetor Solar
+153,Repelente
+154,Cetirizina
+154,Hidratante
+155,Melatonina
+155,Zolpidem
+156,Hidratante
+156,Loratadina
+157,Hidratante
+157,Loratadina
+158,Losartana
+159,Fio Dental
+159,Sabonete
+159,Shampoo
+160,Coristina
+160,Paracetamol
+160,Vitamina C
+161,Desodorante
+162,Cefalexina
+162,Loratadina
+163,Hidroclorotiazida
+163,Losartana
+164,Cetirizina
+164,Hidratante
+165,Protetor Solar
+165,Repelente
+166,Dipirona
+167,Desodorante
+167,Sabonete
+168,Naldecon
+168,Paracetamol
+168,Vitamina C
+169,Hidroclorotiazida
+169,Losartana
+170,Cefalexina
+171,Paracetamol
+171,Resfenol
+171,Vitamina C
+172,Sabonete Facial
+173,Paracetamol
+173,Resfenol
+173,Vitamina C
+174,Creatina
+175,Desodorante
+175,Fio Dental
+175,Shampoo
+176,Alcool em Gel
+176,Dexclorfeniramina
+176,Hidratante
+177,Protetor Solar
+177,Repelente
+178,Hidroclorotiazida
+178,Losartana
+179,Desloratadina
+179,Diclofenaco
+179,Magnesio
+180,Coristina
+181,Enalapril
+182,Hidratante
+182,Loratadina
+183,Hidratante
+183,Loratadina
+184,Coristina
+184,Paracetamol
+184,Vitamina C
+185,Desloratadina
+185,Hidratante
+186,Amoxicilina
+186,Enalapril
+186,Protetor Solar
+186,Vitamina C
+187,Protetor Solar
+187,Repelente
+188,Protetor Solar
+188,Repelente
+189,Desodorante
+189,Fio Dental
+190,Losartana
+191,Cetirizina
+191,Hidratante
+192,Protetor Solar
+192,Repelente
+193,Protetor Solar
+193,Repelente
+194,Hidratante
+195,Hidroclorotiazida
+195,Losartana
+196,Coristina
+196,Vitamina C
+197,Losartana
+198,Hidroclorotiazida
+198,Losartana
+199,Losartana
+200,Aspirina
+200,Cetoprofeno
+200,Neosaldina
+201,Hidratante
+201,Loratadina
+202,Naldecon
+202,Paracetamol
+202,Vitamina C
+203,Cetoprofeno
+204,Protetor Solar
+204,Repelente
+205,Paracetamol
+205,Resfenol
+205,Vitamina C
+206,Vitamina D
+207,Creme Dental
+207,Sabonete
+208,Repelente
+208,Shampoo
+209,Sabonete
+210,Acido Folico
+210,Azitromicina
+210,Dexclorfeniramina
+210,Protetor Solar
+211,Dexclorfeniramina
+212,Coristina
+212,Paracetamol
+212,Vitamina C
+213,Protetor Solar
+213,Repelente
+214,Hidroclorotiazida
+214,Losartana
+215,Protetor Solar
+215,Repelente
+216,Benegrip
+216,Omega 3
+216,Protetor Solar
+217,Paracetamol
+217,Resfenol
+217,Vitamina C
+218,Losartana
+219,Amitriptilina
+219,Cefalexina
+219,Dexclorfeniramina
+219,Sinutab
+220,Hidroclorotiazida
+220,Losartana
+221,Cefalexina
+221,Desloratadina
+221,Vick Xarope
+222,Losartana
+223,Fluoxetina
+224,Clonazepam
+225,Paracetamol
+225,Sinutab
+225,Vitamina C
+226,Creme Dental
+226,Shampoo
+227,Alcool em Gel
+227,Melatonina
+227,Sertralina
+228,Losartana
+229,Coristina
+229,Vitamina C
+230,Zolpidem
+231,Protetor Solar
+231,Repelente
+232,Desloratadina
+232,Hidratante
+233,Hidroclorotiazida
+233,Losartana
+234,Benegrip
+234,Paracetamol
+234,Vitamina C
+235,Hidroclorotiazida
+235,Losartana
+236,Melatonina
+236,Zolpidem
+237,Desodorante
+237,Fio Dental
+238,Protetor Solar
+238,Repelente
+239,Fio Dental
+239,Sabonete
+240,Desodorante
+240,Sabonete
+241,Creme Dental
+241,Sabonete
+241,Shampoo
+242,Hidratante
+243,Losartana
+244,Losartana
+245,Hidroclorotiazida
+245,Losartana
+246,Creme Dental
+246,Shampoo
+247,Protetor Solar
+247,Repelente
+248,Acido Folico
+248,Captopril
+248,Diclofenaco
+248,Sabonete
+249,Naldecon
+249,Vitamina C
+250,Coristina
+250,Vitamina C
+251,Hidroclorotiazida
+251,Losartana
+252,Desodorante
+252,Sabonete
+253,Coristina
+253,Paracetamol
+253,Vitamina C
+254,Hidratante
+254,Loratadina
+255,Creme Dental
+255,Fio Dental
+256,Diazepam
+257,Protetor Solar
+257,Repelente
+258,Coristina
+258,Paracetamol
+258,Vitamina C
+259,Cetirizina
+259,Hidratante
+260,Colageno
+261,Amitriptilina
+261,Hidratante
+262,Cetirizina
+262,Hidratante
+263,Benegrip
+263,Vitamina C
+264,Protetor Solar
+264,Repelente
+265,Losartana
+266,Magnesio
+266,Naproxeno
+266,Sulfametoxazol
+266,Vitamina B12
+267,Diazepam
+267,Melatonina
+268,Cetirizina
+268,Hidratante
+269,Creme Dental
+269,Sabonete
+269,Shampoo
+270,Cetirizina
+270,Hidratante
+271,Protetor Solar
+271,Repelente
+272,Magnesio
+273,Calcio
+273,Sertralina
+274,Losartana
+275,Protetor Solar
+275,Repelente
+276,Losartana
+277,Acido Folico
+277,Dexclorfeniramina
+277,Nimesulida
+278,Hidroclorotiazida
+278,Losartana
+279,Ciprofloxacino
+279,Colageno
+279,Protetor Solar
+279,Sabonete
+280,Losartana
+281,Losartana
+282,Coristina
+282,Vitamina C
+283,Desodorante
+283,Shampoo
+284,Desodorante
+284,Shampoo
+285,Hidroclorotiazida
+285,Losartana
+286,Losartana
+287,Protetor Solar
+287,Repelente
+288,Protetor Solar
+288,Repelente
+289,Complexo B
+290,Shampoo
+291,Hidratante
+291,Loratadina
+292,Diazepam
+292,Melatonina
+293,Desloratadina
+293,Hidratante
+294,Anlodipino
+294,Calcio
+295,Losartana
+295,Naproxeno
+296,Atenolol
+296,Fluoxetina
+296,Sabonete Facial
+297,Desloratadina
+297,Hidratante
+298,Hidroclorotiazida
+298,Losartana
+299,Hidroclorotiazida
+299,Losartana
+300,Protetor Solar
+300,Repelente
+301,Fio Dental
+301,Sabonete
+301,Shampoo
+302,Alprazolam
+303,Neosaldina
+304,Acido Folico
+304,Desloratadina
+304,Polivitaminico
+304,Protetor Solar
+305,Desodorante
+305,Shampoo
+306,Desloratadina
+306,Hidratante
+307,Coristina
+307,Vitamina C
+308,Protetor Solar
+308,Repelente
+309,Naldecon
+309,Vitamina C
+310,Desloratadina
+311,Sabonete
+311,Shampoo
+312,Naldecon
+312,Vitamina C
+313,Creme Dental
+313,Shampoo
+314,Benegrip
+314,Paracetamol
+314,Vitamina C
+315,Protetor Solar
+315,Repelente
+316,Magnesio
+316,Repelente
+317,Amoxicilina
+318,Hidroclorotiazida
+318,Vick Xarope
+319,Creatina
+320,Resfenol
+320,Vitamina C
+321,Azitromicina
+321,Sinutab
+322,Fio Dental
+323,Fio Dental
+323,Shampoo
+324,Protetor Solar
+324,Repelente
+325,Clonazepam
+326,Sabonete
+326,Shampoo
+327,Protetor Solar
+327,Repelente
+328,Protetor Solar
+328,Repelente
+329,Desloratadina
+329,Hidratante
+330,Coristina
+330,Paracetamol
+330,Vitamina C
+331,Hidroclorotiazida
+331,Losartana
+332,Fluoxetina
+333,Loratadina
+333,Vick Xarope
+334,Hidroclorotiazida
+334,Losartana
+335,Creme Dental
+335,Shampoo
+336,Hidroclorotiazida
+336,Losartana
+337,Fio Dental
+337,Sabonete
+337,Shampoo
+338,Cetirizina
+338,Sinutab
+339,Resfenol
+339,Vitamina C
+340,Hidratante
+340,Loratadina
+341,Paracetamol
+341,Resfenol
+341,Vitamina C
+342,Fio Dental
+342,Sabonete
+343,Desodorante
+343,Shampoo
+344,Benegrip
+344,Vitamina C
+345,Protetor Solar
+345,Repelente
+346,Amitriptilina
+346,Captopril
+346,Naldecon
+346,Omega 3
+347,Creme Dental
+348,Protetor Solar
+348,Repelente
+349,Naldecon
+349,Vitamina C
+350,Cefalexina
+350,Hidroclorotiazida
+350,Resfenol
+350,Vick Xarope
+351,Hidroclorotiazida
+351,Losartana
+352,Atenolol
+352,Sabonete
+352,Sinutab
+353,Sinutab
+353,Vitamina C
+354,Benegrip
+354,Vitamina C
+355,Benegrip
+355,Vitamina C
+356,Fio Dental
+356,Sabonete
+357,Dipirona
+358,Aspirina
+358,Enalapril
+358,Naldecon
+359,Protetor Solar
+359,Repelente
+360,Losartana
+361,Naldecon
+361,Vitamina C
+362,Cetirizina
+362,Hidratante
+363,Hidroclorotiazida
+363,Losartana
+364,Acido Folico
+364,Cefalexina
+365,Sabonete
+365,Shampoo
+366,Coristina
+366,Vitamina C
+367,Coristina
+367,Vitamina C
+368,Sabonete
+368,Shampoo
+369,Benegrip
+369,Paracetamol
+369,Vitamina C
+370,Calcio
+370,Dorflex
+370,Sabonete
+371,Hidratante
+371,Loratadina
+372,Desloratadina
+372,Hidratante
+373,Calcio
+373,Fio Dental
+373,Omega 3
+374,Calcio
+374,Cetirizina
+374,Creatina
+375,Losartana
+376,Coristina
+376,Vitamina C
+377,Colageno
+377,Desodorante
+378,Desodorante
+378,Shampoo
+379,Protetor Solar
+379,Repelente
+380,Anlodipino
+380,Creatina
+380,Dexclorfeniramina
+380,Fluoxetina
+381,Hidroclorotiazida
+381,Losartana
+382,Sabonete
+383,Coristina
+383,Paracetamol
+383,Vitamina C
+384,Desodorante
+384,Fio Dental
+385,Alprazolam
+385,Melatonina
+386,Losartana
+387,Vick Xarope
+388,Paracetamol
+388,Resfenol
+388,Vitamina C
+389,Paracetamol
+389,Resfenol
+389,Vitamina C
+390,Protetor Solar
+390,Repelente
+391,Coristina
+391,Paracetamol
+391,Vitamina C
+392,Protetor Solar
+392,Repelente
+393,Protetor Solar
+393,Repelente
+394,Desodorante
+395,Protetor Solar
+395,Repelente
+396,Coristina
+396,Vitamina C
+397,Protetor Solar
+397,Repelente
+398,Protetor Solar
+398,Repelente
+399,Protetor Solar
+399,Repelente
+400,Fexofenadina
+400,Paracetamol
+401,Sabonete Facial
+401,Vitamina B12
+402,Protetor Solar
+402,Repelente
+403,Creme Dental
+403,Desodorante
+403,Fio Dental
+404,Desloratadina
+404,Hidratante
+405,Protetor Solar
+405,Repelente
+406,Hidratante
+406,Loratadina
+407,Protetor Solar
+407,Repelente
+408,Coristina
+408,Paracetamol
+408,Vitamina C
+409,Dipirona
+409,Nimesulida
+410,Desloratadina
+410,Hidratante
+411,Dipirona
+412,Dexclorfeniramina
+413,Protetor Solar
+413,Repelente
+414,Protetor Solar
+414,Repelente
+415,Complexo B
+415,Coristina
+415,Fexofenadina
+415,Naldecon
+416,Protetor Solar
+416,Repelente
+417,Losartana
+418,Naldecon
+418,Vitamina C
+419,Sabonete Facial
+419,Shampoo
+420,Cetirizina
+420,Hidratante
+421,Fexofenadina
+421,Shampoo
+422,Hidroclorotiazida
+422,Losartana
+423,Hidroclorotiazida
+423,Losartana
+424,Losartana
+425,Hidroclorotiazida
+425,Losartana
+426,Creatina
+426,Melatonina
+427,Cetirizina
+427,Hidratante
+428,Desloratadina
+428,Hidratante
+429,Naldecon
+429,Vitamina C
+430,Acido Folico
+430,Creme Dental
+430,Resfenol
+430,Vick Xarope
+431,Creme Dental
+431,Fio Dental
+431,Shampoo
+432,Desodorante
+432,Shampoo
+433,Losartana
+434,Hidroclorotiazida
+434,Losartana
+435,Creme Dental
+435,Fio Dental
+435,Shampoo
+436,Paracetamol
+436,Resfenol
+436,Vitamina C
+437,Diazepam
+437,Melatonina
+438,Diazepam
+439,Losartana
+440,Benegrip
+440,Paracetamol
+440,Vitamina C
+441,Creme Dental
+441,Desloratadina
+441,Dorflex
+442,Cetirizina
+442,Hidratante
+443,Desodorante
+444,Benegrip
+444,Vitamina C
+445,Protetor Solar
+445,Repelente
+446,Sinutab
+446,Vitamina C
+447,Captopril
+447,Losartana
+447,Sertralina
+448,Cetirizina
+448,Hidratante
+449,Creme Dental
+449,Fio Dental
+450,Cetirizina
+450,Hidratante
+451,Hidratante
+451,Loratadina
+452,Hidroclorotiazida
+452,Losartana
+453,Clonazepam
+453,Melatonina
+454,Cetoprofeno
+455,Protetor Solar
+455,Repelente
+456,Diazepam
+456,Melatonina
+457,Fio Dental
+457,Shampoo
+458,Losartana
+459,Amoxicilina
+459,Vick Xarope
+460,Protetor Solar
+460,Repelente
+461,Desloratadina
+461,Sabonete Facial
+462,Cetoprofeno
+462,Sertralina
+462,Vick Xarope
+463,Creme Dental
+464,Hidroclorotiazida
+464,Losartana
+465,Losartana
+466,Creme Dental
+466,Desodorante
+466,Shampoo
+467,Losartana
+468,Protetor Solar
+468,Repelente
+469,Benegrip
+469,Vitamina C
+470,Desloratadina
+470,Hidratante
+471,Protetor Solar
+471,Repelente
+472,Atenolol
+472,Naldecon
+473,Calcio
+474,Hidroclorotiazida
+474,Losartana
+475,Melatonina
+475,Zolpidem
+476,Dorflex
+476,Hidratante
+477,Amitriptilina
+478,Alprazolam
+479,Coristina
+479,Paracetamol
+479,Vitamina C
+480,Cetirizina
+480,Hidratante
+481,Diclofenaco
+481,Vick Xarope
+482,Coristina
+482,Paracetamol
+482,Vitamina C
+483,Creme Dental
+483,Sabonete
+483,Shampoo
+484,Creme Dental
+484,Desodorante
+485,Protetor Solar
+485,Repelente
+486,Paracetamol
+486,Resfenol
+486,Vitamina C
+487,Paracetamol
+487,Resfenol
+487,Vitamina C
+488,Cetirizina
+488,Hidratante
+489,Atenolol
+489,Neosaldina
+490,Complexo B
+490,Naproxeno
+490,Sabonete
+490,Vitamina B12
+491,Shampoo
+492,Protetor Solar
+492,Repelente
+493,Creme Dental
+493,Sabonete
+494,Acido Folico
+495,Fio Dental
+495,Sabonete
+496,Desloratadina
+496,Hidratante
+497,Fio Dental
+497,Sabonete
+497,Shampoo
+498,Resfenol
+498,Vitamina C
+499,Dipirona
+500,Creme Dental
+500,Hidroclorotiazida
+500,Paracetamol
+500,Vitamina B12
+501,Zolpidem
+502,Cetoprofeno
+502,Polivitaminico
+503,Alprazolam
+504,Naldecon
+504,Vitamina C
+505,Acido Folico
+505,Aspirina
+505,Benegrip
+505,Naldecon
+506,Losartana
+507,Benegrip
+507,Vitamina C
+508,Benegrip
+508,Vitamina C
+509,Cetirizina
+509,Hidratante
+510,Hidroclorotiazida
+510,Losartana
+511,Clonazepam
+511,Melatonina
+512,Dorflex
+512,Nimesulida
+512,Shampoo
+513,Protetor Solar
+513,Repelente
+514,Dorflex
+514,Hidroclorotiazida
+515,Clonazepam
+516,Paracetamol
+516,Sinutab
+516,Vitamina C
+517,Protetor Solar
+517,Repelente
+518,Paracetamol
+518,Resfenol
+518,Vitamina C
+519,Coristina
+519,Paracetamol
+519,Vitamina C
+520,Protetor Solar
+520,Repelente
+521,Sabonete
+521,Shampoo
+522,Amitriptilina
+522,Calcio
+522,Sabonete Facial
+523,Benegrip
+523,Paracetamol
+523,Vitamina C
+524,Paracetamol
+524,Resfenol
+524,Vitamina C
+525,Benegrip
+525,Vitamina C
+526,Hidroclorotiazida
+526,Protetor Solar
+527,Benegrip
+527,Vitamina C
+528,Desodorante
+528,Shampoo
+529,Naldecon
+529,Paracetamol
+529,Vitamina C
+530,Fio Dental
+530,Protetor Solar
+530,Sinutab
+531,Desodorante
+532,Protetor Solar
+532,Repelente
+533,Sinutab
+533,Vitamina C
+534,Hidratante
+534,Loratadina
+535,Naldecon
+535,Vitamina C
+536,Cetirizina
+536,Hidratante
+537,Hidroclorotiazida
+537,Losartana
+538,Zolpidem
+539,Coristina
+539,Vitamina C
+540,Benegrip
+540,Ciprofloxacino
+540,Naproxeno
+541,Atenolol
+541,Calcio
+541,Naldecon
+542,Cefalexina
+543,Azitromicina
+543,Losartana
+543,Melatonina
+543,Resfenol
+544,Losartana
+545,Paracetamol
+545,Resfenol
+545,Vitamina C
+546,Atenolol
+546,Desloratadina
+546,Magnesio
+547,Desloratadina
+547,Hidratante
+548,Protetor Solar
+548,Repelente
+549,Hidroclorotiazida
+549,Naldecon
+549,Vitamina D
+550,Hidroclorotiazida
+550,Losartana
+551,Fio Dental
+551,Resfenol
+551,Sabonete Facial
+552,Diazepam
+552,Melatonina
+553,Clonazepam
+554,Cefalexina
+554,Fio Dental
+554,Losartana
+555,Creatina
+555,Melatonina
+556,Resfenol
+556,Vitamina C
+557,Desloratadina
+557,Fexofenadina
+558,Cetoprofeno
+558,Desodorante
+559,Alcool em Gel
+559,Amitriptilina
+559,Captopril
+559,Sabonete Facial
+560,Coristina
+560,Vitamina C
+561,Losartana
+562,Protetor Solar
+562,Repelente
+563,Losartana
+564,Paracetamol
+564,Sinutab
+564,Vitamina C
+565,Hidroclorotiazida
+565,Losartana
+566,Protetor Solar
+566,Repelente
+567,Cetirizina
+567,Hidratante
+568,Melatonina
+568,Zolpidem
+569,Hidroclorotiazida
+569,Losartana
+570,Alprazolam
+571,Alcool em Gel
+571,Sabonete Facial
+572,Creme Dental
+572,Sabonete
+573,Hidroclorotiazida
+573,Losartana
+574,Paracetamol
+574,Resfenol
+574,Vitamina C
+575,Magnesio
+575,Polivitaminico
+576,Colageno
+576,Dexclorfeniramina
+576,Fluoxetina
+577,Desodorante
+577,Fio Dental
+578,Melatonina
+579,Protetor Solar
+579,Repelente
+580,Protetor Solar
+580,Repelente
+581,Protetor Solar
+581,Repelente
+582,Clonazepam
+583,Resfenol
+583,Vitamina C
+584,Sabonete
+584,Shampoo
+585,Hidroclorotiazida
+585,Losartana
+586,Calcio
+586,Paracetamol
+587,Coristina
+588,Hidroclorotiazida
+588,Losartana
+589,Protetor Solar
+589,Repelente
+590,Losartana
+591,Melatonina
+591,Zolpidem
+592,Desodorante
+593,Hidroclorotiazida
+593,Losartana
+594,Sinutab
+594,Vitamina C
+595,Creme Dental
+595,Sabonete
+596,Fio Dental
+596,Sabonete
+597,Benegrip
+597,Vitamina C
+598,Creme Dental
+598,Sabonete
+598,Shampoo
+599,Losartana
+600,Creme Dental
+600,Desodorante
+600,Shampoo
+601,Paracetamol
+601,Sinutab
+601,Vitamina C
+602,Protetor Solar
+602,Repelente
+603,Cetirizina
+603,Hidratante
+604,Desodorante
+604,Fio Dental
+605,Coristina
+605,Paracetamol
+605,Vitamina C
+606,Clonazepam
+606,Melatonina
+607,Resfenol
+607,Vitamina C
+608,Benegrip
+608,Vitamina C
+609,Alprazolam
+610,Coristina
+610,Vitamina C
+611,Dorflex
+612,Creme Dental
+612,Shampoo
+613,Magnesio
+613,Neosaldina
+613,Paracetamol
+614,Losartana
+615,Cefalexina
+615,Sabonete Facial
+616,Sinutab
+616,Vitamina C
+617,Protetor Solar
+617,Repelente
+618,Paracetamol
+618,Sinutab
+618,Vitamina C
+619,Fio Dental
+619,Sabonete
+620,Hidratante
+620,Loratadina
+621,Alprazolam
+622,Losartana
+623,Desloratadina
+623,Hidratante
+624,Clonazepam
+625,Coristina
+625,Paracetamol
+625,Vitamina C
+626,Naldecon
+626,Vitamina C
+627,Naldecon
+627,Paracetamol
+627,Vitamina C
+628,Paracetamol
+628,Resfenol
+628,Vitamina C
+629,Coristina
+629,Vitamina C
+630,Protetor Solar
+630,Repelente
+631,Benegrip
+631,Vitamina C
+632,Zolpidem
+633,Amoxicilina
+633,Protetor Solar
+634,Paracetamol
+634,Sinutab
+634,Vitamina C
+635,Losartana
+636,Coristina
+636,Vitamina C
+637,Naldecon
+637,Paracetamol
+637,Vitamina C
+638,Sabonete
+638,Shampoo
+639,Protetor Solar
+639,Repelente
+640,Omega 3
+640,Sabonete Facial
+641,Captopril
+641,Cefalexina
+642,Losartana
+643,Losartana
+644,Anlodipino
+644,Benegrip
+645,Cetirizina
+645,Hidratante
+646,Coristina
+646,Paracetamol
+646,Vitamina C
+647,Losartana
+648,Hidroclorotiazida
+648,Losartana
+649,Hidroclorotiazida
+649,Losartana
+650,Naldecon
+650,Protetor Solar
+650,Vitamina B12
+651,Fio Dental
+652,Vitamina C
+653,Azitromicina
+653,Fexofenadina
+653,Fio Dental
+653,Vitamina C
+654,Fluoxetina
+655,Protetor Solar
+655,Repelente
+656,Protetor Solar
+656,Repelente
+657,Hidratante
+657,Loratadina
+658,Losartana
+659,Alcool em Gel
+659,Cefalexina
+659,Naproxeno
+660,Protetor Solar
+660,Repelente
+661,Protetor Solar
+661,Repelente
+662,Hidroclorotiazida
+662,Losartana
+663,Ibuprofeno
+663,Losartana
+663,Naproxeno
+663,Vitamina C
+664,Paracetamol
+664,Sinutab
+664,Vitamina C
+665,Desodorante
+665,Fexofenadina
+665,Ibuprofeno
+666,Losartana
+667,Sinutab
+667,Vitamina C
+668,Hidroclorotiazida
+668,Losartana
+669,Losartana
+670,Desloratadina
+670,Hidratante
+671,Coristina
+671,Paracetamol
+671,Vitamina C
+672,Colageno
+672,Ibuprofeno
+673,Losartana
+674,Neosaldina
+674,Repelente
+674,Vitamina C
+675,Paracetamol
+675,Sinutab
+675,Vitamina C
+676,Protetor Solar
+676,Repelente
+677,Fluoxetina
+677,Polivitaminico
+678,Colageno
+678,Fio Dental
+679,Alprazolam
+680,Losartana
+681,Hidratante
+681,Loratadina
+682,Diclofenaco
+683,Captopril
+683,Vitamina B12
+684,Hidroclorotiazida
+684,Losartana
+685,Dorflex
+685,Hidroclorotiazida
+685,Sinutab
+686,Sinutab
+686,Vitamina C
+687,Clonazepam
+687,Melatonina
+688,Alcool em Gel
+688,Ciprofloxacino
+688,Desodorante
+688,Hidratante
+689,Hidroclorotiazida
+689,Losartana
+690,Sinutab
+690,Vitamina C
+691,Protetor Solar
+691,Repelente
+692,Hidroclorotiazida
+692,Losartana
+693,Captopril
+694,Sabonete
+695,Benegrip
+695,Paracetamol
+695,Vitamina C
+696,Losartana
+697,Coristina
+697,Vitamina C
+698,Naldecon
+698,Paracetamol
+698,Vitamina C
+699,Hidroclorotiazida
+699,Losartana
+700,Losartana
+701,Protetor Solar
+701,Repelente
+702,Fio Dental
+702,Sabonete
+703,Losartana
+704,Fio Dental
+704,Shampoo
+705,Acido Folico
+705,Atenolol
+705,Coristina
+705,Ibuprofeno
+706,Creme Dental
+706,Shampoo
+707,Azitromicina
+707,Sulfametoxazol
+708,Dexclorfeniramina
+708,Diclofenaco
+708,Omega 3
+709,Protetor Solar
+709,Repelente
+710,Desodorante
+710,Sabonete
+711,Hidroclorotiazida
+711,Losartana
+712,Naldecon
+712,Paracetamol
+712,Vitamina C
+713,Colageno
+714,Desodorante
+714,Fio Dental
+714,Shampoo
+715,Hidroclorotiazida
+715,Losartana
+716,Fio Dental
+716,Shampoo
+717,Cefalexina
+717,Ciprofloxacino
+717,Melatonina
+717,Resfenol
+718,Clonazepam
+719,Paracetamol
+719,Sinutab
+719,Vitamina C
+720,Protetor Solar
+720,Repelente
+721,Protetor Solar
+721,Repelente
+722,Desloratadina
+722,Hidratante
+723,Resfenol
+723,Vitamina C
+724,Sinutab
+724,Vitamina C
+725,Hidroclorotiazida
+725,Losartana
+726,Anlodipino
+726,Sertralina
+726,Sinutab
+727,Protetor Solar
+727,Repelente
+728,Desodorante
+728,Sabonete
+729,Fio Dental
+729,Sabonete
+729,Shampoo
+730,Protetor Solar
+730,Repelente
+731,Protetor Solar
+731,Repelente
+732,Colageno
+732,Desloratadina
+732,Enalapril
+732,Vick Xarope
+733,Melatonina
+733,Zolpidem
+734,Desodorante
+734,Sabonete
+734,Shampoo
+735,Desloratadina
+735,Hidratante
+736,Protetor Solar
+736,Repelente
+737,Alprazolam
+738,Coristina
+738,Vitamina C
+739,Paracetamol
+739,Resfenol
+739,Vitamina C
+740,Losartana
+741,Protetor Solar
+741,Repelente
+742,Polivitaminico
+742,Vitamina D
+743,Losartana
+744,Protetor Solar
+744,Repelente
+745,Protetor Solar
+745,Repelente
+746,Creme Dental
+746,Desodorante
+747,Cefalexina
+747,Cetirizina
+748,Dipirona
+748,Neosaldina
+749,Desodorante
+749,Sabonete
+750,Losartana
+750,Protetor Solar
+750,Sabonete
+751,Captopril
+751,Diclofenaco
+751,Sabonete Facial
+752,Loratadina
+752,Nimesulida
+753,Atenolol
+753,Calcio
+753,Creatina
+754,Resfenol
+754,Vitamina C
+755,Losartana
+756,Alprazolam
+757,Coristina
+757,Paracetamol
+757,Vitamina C
+758,Protetor Solar
+758,Repelente
+759,Losartana
+760,Protetor Solar
+760,Repelente
+761,Hidratante
+761,Loratadina
+762,Losartana
+763,Losartana
+764,Resfenol
+764,Vitamina C
+765,Creme Dental
+765,Sabonete
+765,Shampoo
+766,Sinutab
+766,Vitamina C
+767,Creme Dental
+767,Sabonete
+768,Hidratante
+768,Vitamina B12
+769,Amoxicilina
+770,Fio Dental
+770,Ibuprofeno
+770,Nimesulida
+771,Calcio
+772,Losartana
+773,Desodorante
+773,Sabonete
+774,Hidroclorotiazida
+774,Losartana
+775,Alprazolam
+776,Protetor Solar
+776,Repelente
+777,Hidroclorotiazida
+778,Benegrip
+778,Cefalexina
+778,Magnesio
+778,Shampoo
+779,Protetor Solar
+779,Repelente
+780,Creme Dental
+780,Fio Dental
+781,Benegrip
+781,Vitamina C
+782,Zolpidem
+783,Desodorante
+783,Sabonete
+784,Coristina
+784,Paracetamol
+784,Vitamina C
+785,Losartana
+786,Amoxicilina
+786,Resfenol
+786,Sinutab
+787,Desodorante
+787,Shampoo
+788,Coristina
+788,Paracetamol
+788,Vitamina C
+789,Losartana
+790,Fexofenadina
+790,Fio Dental
+791,Enalapril
+792,Cetirizina
+792,Hidratante
+793,Losartana
+794,Naldecon
+794,Vitamina C
+795,Naldecon
+795,Vitamina C
+796,Paracetamol
+796,Resfenol
+796,Vitamina C
+797,Sabonete
+798,Losartana
+799,Coristina
+799,Paracetamol
+799,Vitamina C
+800,Calcio
+800,Desodorante
+800,Omega 3
+801,Aspirina
+801,Diclofenaco
+802,Creme Dental
+802,Sabonete
+803,Zolpidem
+804,Coristina
+804,Vitamina C
+805,Calcio
+805,Creatina
+805,Naldecon
+805,Paracetamol
+806,Desodorante
+806,Sabonete
+806,Shampoo
+807,Zolpidem
+808,Desloratadina
+808,Hidratante
+809,Atenolol
+810,Hidroclorotiazida
+810,Losartana
+811,Diazepam
+812,Desloratadina
+813,Creme Dental
+813,Shampoo
+814,Creme Dental
+814,Fio Dental
+814,Shampoo
+815,Cetirizina
+815,Hidratante
+816,Cetirizina
+816,Hidratante
+817,Dipirona
+817,Repelente
+817,Sabonete Facial
+817,Vitamina D
+818,Hidroclorotiazida
+819,Hidroclorotiazida
+819,Losartana
+820,Losartana
+821,Desodorante
+821,Fexofenadina
+821,Sertralina
+822,Protetor Solar
+822,Repelente
+823,Naldecon
+823,Vitamina C
+824,Protetor Solar
+824,Repelente
+825,Protetor Solar
+825,Repelente
+826,Complexo B
+826,Hidratante
+826,Hidroclorotiazida
+827,Melatonina
+827,Zolpidem
+828,Azitromicina
+829,Coristina
+829,Creatina
+829,Paracetamol
+830,Sabonete
+830,Shampoo
+831,Naldecon
+831,Paracetamol
+831,Vitamina C
+832,Coristina
+832,Vitamina C
+833,Cetirizina
+833,Hidratante
+834,Desodorante
+834,Sabonete
+835,Fio Dental
+835,Shampoo
+836,Hidratante
+836,Loratadina
+837,Protetor Solar
+838,Naldecon
+838,Vitamina C
+839,Coristina
+839,Paracetamol
+839,Vitamina C
+840,Alprazolam
+840,Melatonina
+841,Protetor Solar
+841,Repelente
+842,Dexclorfeniramina
+843,Aspirina
+843,Fexofenadina
+843,Losartana
+843,Vitamina D
+844,Alprazolam
+845,Sabonete
+846,Creme Dental
+846,Sabonete
+847,Captopril
+847,Naproxeno
+848,Desloratadina
+848,Hidratante
+849,Creme Dental
+849,Fio Dental
+850,Sabonete
+851,Creme Dental
+851,Sabonete
+851,Shampoo
+852,Ciprofloxacino
+852,Enalapril
+853,Cetirizina
+853,Hidratante
+854,Coristina
+854,Vitamina C
+855,Sabonete
+856,Creatina
+856,Dorflex
+856,Naproxeno
+857,Protetor Solar
+857,Repelente
+858,Dipirona
+858,Paracetamol
+858,Sulfametoxazol
+859,Paracetamol
+860,Paracetamol
+860,Resfenol
+860,Vitamina C
+861,Creme Dental
+861,Shampoo
+862,Desloratadina
+862,Diclofenaco
+862,Losartana
+863,Naldecon
+863,Vitamina C
+864,Losartana
+865,Azitromicina
+865,Hidroclorotiazida
+865,Sabonete Facial
+865,Sinutab
+866,Desloratadina
+867,Dorflex
+868,Protetor Solar
+868,Repelente
+869,Shampoo
+870,Protetor Solar
+870,Repelente
+871,Hidroclorotiazida
+871,Losartana
+872,Sabonete
+873,Cetirizina
+873,Naproxeno
+873,Sinutab
+874,Anlodipino
+874,Azitromicina
+874,Dipirona
+874,Ibuprofeno
+875,Sinutab
+875,Vitamina C
+876,Creme Dental
+876,Sabonete
+877,Cefalexina
+877,Dorflex
+877,Loratadina
+877,Shampoo
+878,Protetor Solar
+878,Repelente
+879,Desloratadina
+879,Hidratante
+880,Losartana
+881,Paracetamol
+881,Sinutab
+881,Vitamina C
+882,Losartana
+883,Resfenol
+883,Vitamina C
+884,Hidroclorotiazida
+884,Losartana
+885,Hidroclorotiazida
+885,Losartana
+886,Losartana
+887,Cetoprofeno
+887,Desodorante
+888,Losartana
+889,Protetor Solar
+889,Repelente
+890,Losartana
+891,Naldecon
+891,Paracetamol
+891,Vitamina C
+892,Amitriptilina
+892,Anlodipino
+892,Cetirizina
+893,Creme Dental
+893,Fio Dental
+893,Sabonete
+894,Hidroclorotiazida
+894,Losartana
+895,Losartana
+896,Azitromicina
+896,Desodorante
+896,Enalapril
+896,Sinutab
+897,Coristina
+897,Vitamina C
+898,Loratadina
+899,Complexo B
+899,Sertralina
+899,Sinutab
+900,Benegrip
+900,Paracetamol
+900,Vitamina C
+901,Cetirizina
+901,Hidratante
+902,Cetirizina
+902,Hidratante
+903,Paracetamol
+903,Sinutab
+903,Vitamina C
+904,Hidroclorotiazida
+904,Losartana
+905,Diazepam
+905,Melatonina
+906,Benegrip
+906,Vitamina C
+907,Desloratadina
+907,Hidratante
+908,Sabonete Facial
+908,Vitamina C
+909,Sinutab
+909,Vitamina C
+910,Anlodipino
+910,Naproxeno
+911,Creme Dental
+911,Shampoo
+912,Desloratadina
+912,Hidratante
+913,Creme Dental
+913,Desloratadina
+913,Fexofenadina
+913,Hidroclorotiazida
+914,Desodorante
+914,Fio Dental
+914,Sabonete
+915,Paracetamol
+915,Resfenol
+915,Vitamina C
+916,Hidroclorotiazida
+916,Losartana
+917,Resfenol
+917,Vitamina C
+918,Amitriptilina
+918,Creme Dental
+919,Atenolol
+920,Desloratadina
+920,Hidratante
+921,Zolpidem
+922,Naldecon
+922,Vitamina C
+923,Hidroclorotiazida
+923,Losartana
+924,Protetor Solar
+924,Repelente
+925,Losartana
+926,Protetor Solar
+926,Repelente
+927,Captopril
+927,Diclofenaco
+927,Naldecon
+927,Sertralina
+928,Protetor Solar
+928,Repelente
+929,Paracetamol
+929,Sinutab
+929,Vitamina C
+930,Sabonete
+930,Sulfametoxazol
+931,Ciprofloxacino
+932,Protetor Solar
+932,Repelente
+933,Paracetamol
+933,Sinutab
+933,Vitamina C
+934,Acido Folico
+935,Hidroclorotiazida
+935,Losartana
+936,Protetor Solar
+936,Repelente
+937,Complexo B
+937,Creme Dental
+937,Vick Xarope
+938,Hidroclorotiazida
+938,Losartana
+939,Paracetamol
+939,Sinutab
+939,Vitamina C
+940,Protetor Solar
+940,Repelente
+941,Protetor Solar
+941,Repelente
+942,Protetor Solar
+942,Repelente
+943,Paracetamol
+943,Resfenol
+943,Vitamina C
+944,Alcool em Gel
+944,Desloratadina
+945,Hidroclorotiazida
+945,Losartana
+946,Coristina
+946,Losartana
+946,Shampoo
+946,Vick Xarope
+947,Protetor Solar
+947,Repelente
+948,Protetor Solar
+948,Repelente
+949,Desodorante
+950,Naldecon
+950,Paracetamol
+950,Vitamina C
+951,Naldecon
+951,Vitamina C
+952,Losartana
+953,Enalapril
+953,Hidratante
+953,Losartana
+953,Repelente
+954,Resfenol
+954,Vitamina C
+955,Alprazolam
+955,Melatonina
+956,Alprazolam
+957,Hidroclorotiazida
+957,Losartana
+958,Zolpidem
+959,Protetor Solar
+959,Repelente
+960,Azitromicina
+960,Dipirona
+960,Sertralina
+961,Naldecon
+961,Paracetamol
+961,Vitamina C
+962,Clonazepam
+962,Melatonina
+963,Protetor Solar
+963,Repelente
+964,Protetor Solar
+964,Repelente
+965,Anlodipino
+966,Creme Dental
+966,Desodorante
+967,Paracetamol
+967,Sinutab
+967,Vitamina C
+968,Naldecon
+968,Vitamina C
+969,Fio Dental
+969,Naldecon
+969,Vitamina B12
+969,Vitamina C
+970,Desodorante
+970,Fio Dental
+970,Shampoo
+971,Fio Dental
+971,Sabonete
+972,Captopril
+972,Creatina
+972,Sulfametoxazol
+973,Creme Dental
+973,Desodorante
+974,Protetor Solar
+974,Repelente
+975,Benegrip
+975,Vitamina C
+976,Cetirizina
+976,Complexo B
+976,Resfenol
+977,Sinutab
+977,Vitamina C
+978,Hidroclorotiazida
+978,Losartana
+979,Diazepam
+980,Dipirona
+981,Losartana
+982,Hidroclorotiazida
+982,Losartana
+983,Cetirizina
+983,Neosaldina
+983,Shampoo
+984,Protetor Solar
+984,Repelente
+985,Resfenol
+985,Vitamina C
+986,Naldecon
+986,Paracetamol
+986,Vitamina C
+987,Azitromicina
+987,Colageno
+987,Dipirona
+988,Naldecon
+988,Paracetamol
+988,Vitamina C
+989,Acido Folico
+989,Benegrip
+989,Repelente
+990,Losartana
+991,Protetor Solar
+991,Repelente
+992,Melatonina
+992,Sertralina
+993,Cetoprofeno
+993,Fio Dental
+993,Loratadina
+993,Vitamina B12
+994,Hidratante
+994,Loratadina
+995,Losartana
+996,Losartana
+997,Desodorante
+998,Naldecon
+998,Paracetamol
+998,Vitamina C
+999,Hidroclorotiazida
+999,Losartana
+1000,Paracetamol
+1000,Resfenol
+1000,Vitamina C
+1001,Diazepam
+1001,Melatonina
+1002,Cetoprofeno
+1002,Ibuprofeno
+1002,Shampoo
+1002,Vitamina D
+1003,Azitromicina
+1003,Desodorante
+1003,Vick Xarope
+1004,Benegrip
+1004,Vitamina C
+1005,Protetor Solar
+1005,Repelente
+1006,Loratadina
+1006,Shampoo
+1007,Protetor Solar
+1007,Repelente
+1008,Coristina
+1008,Vitamina C
+1009,Losartana
+1010,Sertralina
+1011,Hidroclorotiazida
+1011,Losartana
+1012,Shampoo
+1013,Protetor Solar
+1013,Repelente
+1014,Benegrip
+1014,Paracetamol
+1014,Vitamina C
+1015,Diazepam
+1015,Melatonina
+1016,Magnesio
+1016,Sertralina
+1017,Paracetamol
+1017,Sinutab
+1017,Vitamina C
+1018,Captopril
+1018,Ibuprofeno
+1019,Melatonina
+1020,Cetirizina
+1020,Hidratante
+1021,Hidroclorotiazida
+1021,Losartana
+1022,Paracetamol
+1022,Sinutab
+1022,Vitamina C
+1023,Benegrip
+1023,Vitamina C
+1024,Naldecon
+1025,Benegrip
+1025,Paracetamol
+1025,Vitamina C
+1026,Protetor Solar
+1026,Repelente
+1027,Desloratadina
+1027,Hidratante
+1028,Protetor Solar
+1028,Repelente
+1029,Clonazepam
+1029,Melatonina
+1030,Paracetamol
+1030,Sinutab
+1030,Vitamina C
+1031,Diclofenaco
+1031,Fluoxetina
+1031,Vitamina B12
+1032,Creme Dental
+1032,Shampoo
+1033,Hidroclorotiazida
+1033,Losartana
+1034,Hidratante
+1034,Loratadina
+1035,Desodorante
+1035,Sabonete
+1036,Coristina
+1036,Paracetamol
+1036,Vitamina C
+1037,Protetor Solar
+1037,Repelente
+1038,Resfenol
+1038,Vitamina C
+1039,Diclofenaco
+1039,Dipirona
+1039,Fluoxetina
+1039,Vitamina D
+1040,Losartana
+1041,Magnesio
+1042,Colageno
+1043,Sinutab
+1043,Vitamina C
+1044,Losartana
+1045,Amitriptilina
+1045,Captopril
+1045,Nimesulida
+1046,Sinutab
+1046,Vitamina C
+1047,Coristina
+1047,Vitamina C
+1048,Sabonete Facial
+1049,Creme Dental
+1049,Desodorante
+1050,Creme Dental
+1050,Desodorante
+1051,Protetor Solar
+1051,Repelente
+1052,Desodorante
+1052,Shampoo
+1053,Losartana
+1054,Protetor Solar
+1054,Repelente
+1055,Resfenol
+1055,Vitamina C
+1056,Cetirizina
+1056,Hidratante
+1057,Hidroclorotiazida
+1057,Losartana
+1058,Alcool em Gel
+1058,Anlodipino
+1058,Atenolol
+1058,Hidratante
+1059,Ibuprofeno
+1059,Losartana
+1059,Protetor Solar
+1059,Shampoo
+1060,Calcio
+1060,Coristina
+1060,Dexclorfeniramina
+1061,Sinutab
+1061,Vitamina C
+1062,Hidroclorotiazida
+1062,Losartana
+1063,Sinutab
+1063,Vitamina C
+1064,Benegrip
+1064,Vitamina C
+1065,Hidroclorotiazida
+1065,Losartana
+1066,Alcool em Gel
+1066,Cetirizina
+1066,Cetoprofeno
+1066,Complexo B
+1067,Hidroclorotiazida
+1067,Losartana
+1068,Sabonete
+1069,Losartana
+1070,Nimesulida
+1071,Hidroclorotiazida
+1071,Losartana
+1072,Desloratadina
+1072,Hidratante
+1073,Vick Xarope
+1074,Cefalexina
+1074,Melatonina
+1074,Naldecon
+1075,Benegrip
+1075,Vitamina C
+1076,Captopril
+1076,Cefalexina
+1076,Fluoxetina
+1076,Vitamina C
+1077,Melatonina
+1077,Zolpidem
+1078,Cetirizina
+1078,Hidratante
+1079,Alcool em Gel
+1079,Melatonina
+1080,Desodorante
+1080,Shampoo
+1081,Resfenol
+1081,Vitamina C
+1082,Paracetamol
+1082,Resfenol
+1082,Vitamina C
+1083,Amitriptilina
+1083,Dexclorfeniramina
+1083,Losartana
+1083,Vitamina B12
+1084,Resfenol
+1084,Vitamina C
+1085,Clonazepam
+1086,Melatonina
+1086,Zolpidem
+1087,Protetor Solar
+1087,Repelente
+1088,Resfenol
+1088,Vitamina C
+1089,Sinutab
+1089,Vitamina C
+1090,Protetor Solar
+1090,Repelente
+1091,Azitromicina
+1091,Desloratadina
+1092,Sinutab
+1092,Vitamina C
+1093,Hidratante
+1093,Loratadina
+1094,Desodorante
+1094,Sabonete
+1095,Hidroclorotiazida
+1095,Losartana
+1096,Fio Dental
+1097,Alcool em Gel
+1097,Cefalexina
+1097,Hidratante
+1098,Creme Dental
+1098,Desodorante
+1098,Shampoo
+1099,Amoxicilina
+1099,Azitromicina
+1099,Polivitaminico
+1099,Sulfametoxazol
+1100,Hidroclorotiazida
+1100,Losartana
+1101,Losartana
+1102,Aspirina
+1102,Fexofenadina
+1103,Protetor Solar
+1103,Repelente
+1104,Hidratante
+1104,Loratadina
+1105,Cetirizina
+1106,Benegrip
+1106,Desodorante
+1106,Loratadina
+1106,Protetor Solar
+1107,Colageno
+1107,Enalapril
+1107,Fio Dental
+1107,Nimesulida
+1108,Losartana
+1109,Losartana
+1110,Protetor Solar
+1110,Repelente
+1111,Shampoo
+1112,Benegrip
+1112,Paracetamol
+1112,Vitamina C
+1113,Vitamina C
+1114,Protetor Solar
+1114,Repelente
+1115,Benegrip
+1115,Vitamina C
+1116,Sabonete Facial
+1117,Complexo B
+1117,Ibuprofeno
+1117,Loratadina
+1117,Repelente
+1118,Fio Dental
+1118,Shampoo
+1119,Desloratadina
+1119,Hidratante
+1120,Diazepam
+1121,Complexo B
+1121,Hidratante
+1121,Sinutab
+1122,Naldecon
+1122,Vitamina C
+1123,Protetor Solar
+1123,Repelente
+1124,Acido Folico
+1124,Alcool em Gel
+1124,Cetoprofeno
+1124,Polivitaminico
+1125,Creme Dental
+1125,Desodorante
+1126,Protetor Solar
+1126,Repelente
+1127,Hidroclorotiazida
+1127,Losartana
+1128,Cetirizina
+1128,Dipirona
+1128,Enalapril
+1128,Neosaldina
+1129,Acido Folico
+1129,Aspirina
+1129,Losartana
+1130,Alprazolam
+1130,Melatonina
+1131,Complexo B
+1131,Hidroclorotiazida
+1131,Resfenol
+1131,Sertralina
+1132,Amitriptilina
+1132,Losartana
+1132,Vick Xarope
+1133,Losartana
+1134,Naldecon
+1134,Paracetamol
+1134,Vitamina C
+1135,Alprazolam
+1136,Captopril
+1136,Dexclorfeniramina
+1136,Shampoo
+1137,Protetor Solar
+1137,Repelente
+1138,Anlodipino
+1139,Captopril
+1139,Loratadina
+1139,Omega 3
+1140,Hidratante
+1140,Loratadina
+1141,Losartana
+1142,Amitriptilina
+1142,Naldecon
+1142,Repelente
+1143,Hidroclorotiazida
+1143,Losartana
+1144,Hidroclorotiazida
+1144,Losartana
+1145,Naldecon
+1145,Vitamina C
+1146,Hidroclorotiazida
+1146,Losartana
+1147,Alcool em Gel
+1147,Desodorante
+1147,Fio Dental
+1148,Protetor Solar
+1148,Repelente
+1149,Loratadina
+1149,Neosaldina
+1149,Nimesulida
+1150,Hidroclorotiazida
+1150,Losartana
+1151,Cetirizina
+1151,Hidratante
+1152,Losartana
+1153,Desloratadina
+1154,Benegrip
+1154,Vitamina C
+1155,Creme Dental
+1156,Desloratadina
+1156,Hidratante
+1157,Sinutab
+1157,Vitamina C
+1158,Losartana
+1159,Captopril
+1159,Creatina
+1159,Paracetamol
+1160,Losartana
+1161,Creme Dental
+1161,Desodorante
+1162,Desloratadina
+1162,Hidratante
+1163,Protetor Solar
+1163,Repelente
+1164,Naldecon
+1165,Hidroclorotiazida
+1165,Losartana
+1166,Sabonete
+1167,Desloratadina
+1167,Hidratante
+1168,Desodorante
+1168,Fio Dental
+1169,Benegrip
+1169,Vitamina C
+1170,Hidratante
+1170,Loratadina
+1171,Protetor Solar
+1171,Repelente
+1172,Hidroclorotiazida
+1172,Losartana
+1173,Coristina
+1173,Paracetamol
+1173,Vitamina C
+1174,Fio Dental
+1174,Sabonete
+1174,Shampoo
+1175,Protetor Solar
+1175,Resfenol
+1176,Protetor Solar
+1176,Repelente
+1177,Dorflex
+1178,Creme Dental
+1179,Dipirona
+1179,Hidroclorotiazida
+1179,Ibuprofeno
+1180,Protetor Solar
+1180,Repelente
+1181,Hidroclorotiazida
+1181,Losartana
+1182,Coristina
+1182,Vitamina C
+1183,Protetor Solar
+1183,Repelente
+1184,Clonazepam
+1184,Melatonina
+1185,Sinutab
+1185,Vitamina C
+1186,Creme Dental
+1186,Fio Dental
+1186,Shampoo
+1187,Protetor Solar
+1187,Repelente
+1188,Losartana
+1189,Naldecon
+1189,Paracetamol
+1189,Vitamina C
+1190,Cetirizina
+1190,Naldecon
+1190,Sabonete Facial
+1191,Desodorante
+1191,Ibuprofeno
+1192,Alcool em Gel
+1192,Enalapril
+1192,Hidratante
+1192,Naldecon
+1193,Losartana
+1194,Protetor Solar
+1194,Repelente
+1195,Losartana
+1196,Azitromicina
+1196,Colageno
+1196,Loratadina
+1196,Sertralina
+1197,Sinutab
+1197,Vitamina C
+1198,Hidroclorotiazida
+1198,Losartana
+1199,Naldecon
+1199,Sertralina
+1200,Fio Dental
+1200,Shampoo
+1201,Protetor Solar
+1201,Repelente
+1202,Cetirizina
+1202,Hidratante
+1203,Benegrip
+1203,Creme Dental
+1203,Hidroclorotiazida
+1204,Hidratante
+1204,Losartana
+1205,Cetirizina
+1205,Hidratante
+1206,Cetirizina
+1206,Complexo B
+1206,Dorflex
+1206,Polivitaminico
+1207,Losartana
+1208,Sabonete
+1208,Shampoo
+1209,Fio Dental
+1209,Sabonete
+1210,Protetor Solar
+1210,Repelente
+1211,Cetoprofeno
+1211,Desodorante
+1211,Diclofenaco
+1211,Shampoo
+1212,Benegrip
+1212,Vitamina C
+1213,Coristina
+1213,Paracetamol
+1213,Vitamina C
+1214,Protetor Solar
+1214,Repelente
+1215,Alprazolam
+1216,Cefalexina
+1217,Naldecon
+1217,Vitamina C
+1218,Desodorante
+1218,Sabonete
+1219,Benegrip
+1219,Hidratante
+1219,Losartana
+1219,Sabonete
+1220,Cefalexina
+1220,Cetirizina
+1220,Losartana
+1221,Sabonete
+1221,Shampoo
+1222,Atenolol
+1222,Ciprofloxacino
+1223,Protetor Solar
+1223,Repelente
+1224,Amoxicilina
+1224,Atenolol
+1225,Naldecon
+1225,Paracetamol
+1225,Vitamina C
+1226,Coristina
+1226,Creatina
+1226,Ibuprofeno
+1227,Losartana
+1228,Protetor Solar
+1228,Repelente
+1229,Coristina
+1229,Vitamina C
+1230,Cetirizina
+1230,Hidratante
+1231,Coristina
+1231,Paracetamol
+1231,Vitamina C
+1232,Creme Dental
+1232,Fio Dental
+1233,Acido Folico
+1233,Losartana
+1233,Naldecon
+1233,Neosaldina
+1234,Protetor Solar
+1234,Repelente
+1235,Hidroclorotiazida
+1235,Losartana
+1236,Benegrip
+1236,Vitamina C
+1237,Coristina
+1237,Paracetamol
+1237,Vitamina C
+1238,Fio Dental
+1238,Sabonete
+1239,Hidroclorotiazida
+1239,Losartana
+1240,Losartana
+1241,Anlodipino
+1241,Coristina
+1242,Diazepam
+1242,Melatonina
+1243,Amitriptilina
+1244,Protetor Solar
+1244,Repelente
+1245,Benegrip
+1245,Paracetamol
+1245,Vitamina C
+1246,Naldecon
+1246,Vitamina C
+1247,Creme Dental
+1248,Coristina
+1248,Vitamina C
+1249,Hidroclorotiazida
+1249,Losartana
+1250,Coristina
+1250,Vitamina C
+1251,Hidroclorotiazida
+1251,Losartana
+1252,Creme Dental
+1252,Shampoo
+1253,Fio Dental
+1254,Fio Dental
+1254,Sabonete
+1255,Aspirina
+1256,Losartana
+1257,Protetor Solar
+1257,Repelente
+1258,Alprazolam
+1259,Hidroclorotiazida
+1259,Losartana
+1260,Benegrip
+1260,Vitamina C
+1261,Sertralina
+1262,Protetor Solar
+1262,Repelente
+1263,Losartana
+1264,Coristina
+1264,Vitamina C
+1265,Benegrip
+1265,Vitamina C
+1266,Resfenol
+1266,Vitamina C
+1267,Clonazepam
+1268,Resfenol
+1268,Vitamina C
+1269,Benegrip
+1269,Vitamina C
+1270,Zolpidem
+1271,Paracetamol
+1271,Sinutab
+1271,Vitamina C
+1272,Losartana
+1273,Benegrip
+1273,Vitamina C
+1274,Desodorante
+1274,Fio Dental
+1274,Shampoo
+1275,Aspirina
+1275,Desloratadina
+1276,Alprazolam
+1277,Hidroclorotiazida
+1277,Losartana
+1278,Coristina
+1278,Vitamina C
+1279,Creme Dental
+1279,Sabonete
+1279,Shampoo
+1280,Azitromicina
+1280,Fluoxetina
+1280,Losartana
+1280,Melatonina
+1281,Protetor Solar
+1281,Repelente
+1282,Benegrip
+1282,Vitamina C
+1283,Paracetamol
+1283,Resfenol
+1283,Vitamina C
+1284,Hidroclorotiazida
+1284,Losartana
+1285,Desodorante
+1285,Nimesulida
+1285,Shampoo
+1286,Resfenol
+1286,Vitamina C
+1287,Zolpidem
+1288,Sabonete
+1289,Creme Dental
+1289,Sabonete
+1290,Creme Dental
+1290,Sabonete
+1291,Resfenol
+1291,Vitamina C
+1292,Coristina
+1292,Paracetamol
+1292,Vitamina C
+1293,Losartana
+1294,Polivitaminico
+1294,Resfenol
+1294,Sabonete
+1295,Protetor Solar
+1295,Repelente
+1296,Paracetamol
+1296,Sinutab
+1296,Vitamina C
+1297,Amitriptilina
+1297,Amoxicilina
+1297,Sinutab
+1298,Azitromicina
+1298,Creme Dental
+1299,Naldecon
+1299,Vitamina C
+1300,Hidroclorotiazida
+1300,Losartana
+1301,Hidroclorotiazida
+1301,Losartana
+1302,Amitriptilina
+1302,Repelente
+1303,Benegrip
+1303,Paracetamol
+1303,Vitamina C
+1304,Naldecon
+1304,Vitamina C
+1305,Fio Dental
+1305,Shampoo
+1306,Naldecon
+1306,Vitamina C
+1307,Fio Dental
+1307,Sabonete
+1308,Zolpidem
+1309,Loratadina
+1310,Magnesio
+1311,Hidroclorotiazida
+1311,Losartana
+1312,Fio Dental
+1312,Shampoo
+1313,Sinutab
+1313,Vitamina C
+1314,Clonazepam
+1315,Clonazepam
+1315,Melatonina
+1316,Hidroclorotiazida
+1316,Losartana
+1317,Creme Dental
+1317,Desodorante
+1317,Shampoo
+1318,Diazepam
+1319,Benegrip
+1319,Paracetamol
+1319,Vitamina C
+1320,Protetor Solar
+1320,Repelente
+1321,Desodorante
+1321,Sabonete
+1322,Paracetamol
+1322,Resfenol
+1322,Vitamina C
+1323,Hidroclorotiazida
+1323,Losartana
+1324,Anlodipino
+1324,Atenolol
+1324,Hidratante
+1325,Naldecon
+1325,Vitamina C
+1326,Losartana
+1327,Hidroclorotiazida
+1327,Losartana
+1328,Paracetamol
+1328,Sinutab
+1328,Vitamina C
+1329,Paracetamol
+1329,Sinutab
+1329,Vitamina C
+1330,Desloratadina
+1330,Hidroclorotiazida
+1331,Losartana
+1332,Cetirizina
+1332,Fluoxetina
+1332,Hidroclorotiazida
+1332,Sabonete
+1333,Hidratante
+1333,Loratadina
+1334,Losartana
+1335,Benegrip
+1335,Vitamina C
+1336,Diazepam
+1336,Melatonina
+1337,Desloratadina
+1337,Hidratante
+1338,Acido Folico
+1338,Enalapril
+1338,Nimesulida
+1338,Sabonete
+1339,Sabonete
+1339,Shampoo
+1340,Naldecon
+1340,Sabonete
+1340,Vitamina D
+1341,Benegrip
+1341,Paracetamol
+1341,Vitamina C
+1342,Naldecon
+1342,Vitamina C
+1343,Paracetamol
+1343,Sinutab
+1343,Vitamina C
+1344,Anlodipino
+1344,Azitromicina
+1345,Losartana
+1346,Desloratadina
+1346,Hidratante
+1347,Cefalexina
+1347,Colageno
+1347,Paracetamol
+1348,Fexofenadina
+1348,Ibuprofeno
+1348,Vitamina B12
+1349,Shampoo
+1350,Melatonina
+1350,Zolpidem
+1351,Creme Dental
+1351,Fio Dental
+1351,Sabonete
+1352,Protetor Solar
+1352,Repelente
+1353,Hidroclorotiazida
+1354,Aspirina
+1354,Melatonina
+1355,Resfenol
+1356,Naldecon
+1356,Repelente
+1357,Hidroclorotiazida
+1357,Losartana
+1358,Azitromicina
+1358,Sulfametoxazol
+1359,Desodorante
+1359,Sabonete
+1359,Shampoo
+1360,Zolpidem
+1361,Naldecon
+1361,Vitamina C
+1362,Cetirizina
+1362,Hidratante
+1363,Resfenol
+1363,Vitamina C
+1364,Vitamina C
+1365,Protetor Solar
+1365,Repelente
+1366,Paracetamol
+1366,Sinutab
+1366,Vitamina C
+1367,Hidratante
+1367,Loratadina
+1368,Diazepam
+1368,Melatonina
+1369,Hidroclorotiazida
+1369,Losartana
+1370,Hidratante
+1370,Loratadina
+1371,Coristina
+1371,Paracetamol
+1371,Vitamina C
+1372,Protetor Solar
+1372,Repelente
+1373,Fio Dental
+1373,Shampoo
+1374,Protetor Solar
+1374,Repelente
+1375,Cetirizina
+1375,Hidratante
+1376,Amoxicilina
+1376,Melatonina
+1377,Hidroclorotiazida
+1378,Loratadina
+1379,Hidroclorotiazida
+1379,Losartana
+1380,Losartana
+1381,Zolpidem
+1382,Coristina
+1382,Paracetamol
+1382,Vitamina C
+1383,Alprazolam
+1384,Cetirizina
+1384,Hidratante
+1385,Losartana
+1386,Paracetamol
+1386,Resfenol
+1386,Vitamina C
+1387,Anlodipino
+1388,Naldecon
+1388,Vick Xarope
+1389,Acido Folico
+1390,Benegrip
+1390,Hidratante
+1391,Protetor Solar
+1391,Repelente
+1392,Alcool em Gel
+1392,Loratadina
+1392,Magnesio
+1392,Protetor Solar
+1393,Cetirizina
+1393,Hidratante
+1394,Coristina
+1394,Vitamina C
+1395,Protetor Solar
+1395,Repelente
+1396,Cetirizina
+1396,Resfenol
+1397,Diazepam
+1398,Naldecon
+1398,Paracetamol
+1398,Vitamina C
+1399,Melatonina
+1400,Protetor Solar
+1400,Repelente
+1401,Fio Dental
+1401,Sabonete
+1401,Shampoo
+1402,Resfenol
+1402,Vitamina C
+1403,Desloratadina
+1403,Hidratante
+1404,Protetor Solar
+1404,Repelente
+1405,Creatina
+1405,Neosaldina
+1406,Naldecon
+1407,Losartana
+1408,Shampoo
+1409,Desodorante
+1409,Sabonete
+1410,Creme Dental
+1410,Sabonete
+1411,Protetor Solar
+1411,Repelente
+1412,Cetirizina
+1412,Hidratante
+1413,Ibuprofeno
+1414,Creme Dental
+1414,Fio Dental
+1414,Shampoo
+1415,Paracetamol
+1415,Sinutab
+1415,Vitamina C
+1416,Losartana
+1417,Desloratadina
+1417,Hidratante
+1418,Dexclorfeniramina
+1418,Paracetamol
+1418,Vitamina D
+1419,Hidratante
+1419,Loratadina
+1420,Paracetamol
+1420,Sinutab
+1420,Vitamina C
+1421,Clonazepam
+1421,Melatonina
+1422,Shampoo
+1423,Protetor Solar
+1423,Repelente
+1424,Paracetamol
+1424,Sinutab
+1424,Vitamina C
+1425,Creme Dental
+1425,Desodorante
+1425,Fio Dental
+1426,Paracetamol
+1426,Resfenol
+1426,Vitamina C
+1427,Protetor Solar
+1427,Repelente
+1428,Losartana
+1429,Shampoo
+1430,Complexo B
+1430,Protetor Solar
+1431,Aspirina
+1431,Fio Dental
+1431,Naldecon
+1431,Shampoo
+1432,Creme Dental
+1432,Fio Dental
+1433,Dorflex
+1433,Hidroclorotiazida
+1433,Sabonete
+1434,Hidroclorotiazida
+1434,Losartana
+1435,Azitromicina
+1435,Loratadina
+1435,Melatonina
+1436,Creatina
+1436,Naproxeno
+1437,Dipirona
+1437,Magnesio
+1438,Sabonete
+1439,Hidroclorotiazida
+1439,Losartana
+1440,Hidroclorotiazida
+1440,Losartana
+1441,Paracetamol
+1441,Sinutab
+1441,Vitamina C
+1442,Benegrip
+1442,Paracetamol
+1442,Vitamina C
+1443,Acido Folico
+1443,Shampoo
+1443,Vitamina D
+1444,Hidroclorotiazida
+1444,Losartana
+1445,Desodorante
+1445,Shampoo
+1446,Dipirona
+1446,Sertralina
+1447,Desloratadina
+1447,Hidratante
+1448,Coristina
+1448,Paracetamol
+1448,Vitamina C
+1449,Sinutab
+1449,Vitamina C
+1450,Protetor Solar
+1450,Repelente
+1451,Resfenol
+1451,Vitamina C
+1452,Creme Dental
+1452,Shampoo
+1453,Amoxicilina
+1453,Colageno
+1453,Omega 3
+1453,Vitamina B12
+1454,Coristina
+1454,Vitamina C
+1455,Coristina
+1455,Vitamina C
+1456,Losartana
+1457,Protetor Solar
+1457,Repelente
+1458,Losartana
+1458,Naldecon
+1458,Shampoo
+1459,Losartana
+1460,Desloratadina
+1460,Hidratante
+1461,Protetor Solar
+1461,Repelente
+1462,Protetor Solar
+1462,Repelente
+1463,Sabonete
+1463,Shampoo
+1464,Naldecon
+1464,Vitamina C
+1465,Losartana
+1466,Naldecon
+1466,Vitamina C
+1467,Benegrip
+1467,Paracetamol
+1467,Vitamina C
+1468,Creatina
+1468,Magnesio
+1469,Sinutab
+1469,Vitamina C
+1470,Hidroclorotiazida
+1470,Losartana
+1471,Azitromicina
+1472,Creme Dental
+1472,Shampoo
+1473,Creme Dental
+1473,Fio Dental
+1473,Shampoo
+1474,Paracetamol
+1474,Resfenol
+1474,Vitamina C
+1475,Clonazepam
+1476,Losartana
+1477,Sabonete
+1478,Coristina
+1478,Vitamina C
+1479,Protetor Solar
+1479,Repelente
+1480,Dexclorfeniramina
+1481,Sinutab
+1481,Vitamina C
+1482,Calcio
+1482,Complexo B
+1482,Creatina
+1482,Loratadina
+1483,Benegrip
+1483,Vitamina C
+1484,Desloratadina
+1484,Hidratante
+1485,Fio Dental
+1485,Sabonete
+1486,Resfenol
+1486,Vitamina C
+1487,Fio Dental
+1487,Shampoo
+1488,Aspirina
+1488,Desloratadina
+1489,Losartana
+1490,Paracetamol
+1490,Sinutab
+1490,Vitamina C
+1491,Creme Dental
+1491,Desodorante
+1491,Shampoo
+1492,Naldecon
+1492,Paracetamol
+1492,Vitamina C
+1493,Protetor Solar
+1493,Repelente
+1494,Aspirina
+1494,Fexofenadina
+1494,Fio Dental
+1495,Amoxicilina
+1495,Coristina
+1495,Dorflex
+1495,Hidroclorotiazida
+1496,Coristina
+1496,Vitamina C
+1497,Hidroclorotiazida
+1497,Losartana
+1498,Losartana
+1499,Alcool em Gel
+1499,Anlodipino
+1499,Cefalexina
+1500,Creme Dental
+1501,Protetor Solar
+1501,Repelente
+1502,Coristina
+1502,Vitamina C
+1503,Hidroclorotiazida
+1503,Losartana
+1504,Protetor Solar
+1504,Repelente
+1505,Resfenol
+1505,Vitamina C
+1506,Resfenol
+1506,Vitamina C
+1507,Creme Dental
+1508,Dexclorfeniramina
+1508,Dipirona
+1508,Shampoo
+1508,Sulfametoxazol
+1509,Paracetamol
+1509,Sinutab
+1509,Vitamina C
+1510,Diazepam
+1510,Melatonina
+1511,Melatonina
+1512,Hidroclorotiazida
+1512,Losartana
+1513,Naldecon
+1513,Vitamina C
+1514,Protetor Solar
+1514,Repelente
+1515,Cetoprofeno
+1515,Creatina
+1516,Hidroclorotiazida
+1516,Losartana
+1517,Protetor Solar
+1517,Repelente
+1518,Protetor Solar
+1518,Repelente
+1519,Amitriptilina
+1519,Cetirizina
+1520,Sinutab
+1520,Vitamina C
+1521,Clonazepam
+1522,Creme Dental
+1522,Fio Dental
+1523,Hidratante
+1523,Loratadina
+1524,Losartana
+1525,Acido Folico
+1525,Alcool em Gel
+1525,Creme Dental
+1526,Alprazolam
+1526,Melatonina
+1527,Losartana
+1528,Zolpidem
+1529,Naldecon
+1529,Neosaldina
+1530,Aspirina
+1530,Protetor Solar
+1530,Sinutab
+1531,Hidratante
+1531,Loratadina
+1532,Benegrip
+1532,Vitamina C
+1533,Protetor Solar
+1533,Repelente
+1534,Protetor Solar
+1534,Repelente
+1535,Hidroclorotiazida
+1535,Losartana
+1536,Acido Folico
+1536,Dorflex
+1536,Omega 3
+1537,Amoxicilina
+1538,Creme Dental
+1538,Fio Dental
+1539,Hidroclorotiazida
+1539,Losartana
+1540,Shampoo
+1541,Clonazepam
+1542,Desodorante
+1543,Desodorante
+1544,Coristina
+1544,Paracetamol
+1544,Vitamina C
+1545,Protetor Solar
+1545,Repelente
+1546,Cetirizina
+1546,Hidratante
+1547,Omega 3
+1547,Sertralina
+1548,Protetor Solar
+1548,Repelente
+1549,Hidroclorotiazida
+1549,Losartana
+1550,Desodorante
+1550,Shampoo
+1551,Benegrip
+1551,Paracetamol
+1551,Vitamina C
+1552,Creatina
+1553,Protetor Solar
+1553,Repelente
+1554,Anlodipino
+1554,Diclofenaco
+1555,Naldecon
+1555,Vitamina C
+1556,Creme Dental
+1556,Desloratadina
+1556,Dipirona
+1556,Shampoo
+1557,Fluoxetina
+1557,Sulfametoxazol
+1558,Atenolol
+1558,Benegrip
+1558,Omega 3
+1558,Polivitaminico
+1559,Hidroclorotiazida
+1559,Losartana
+1560,Hidroclorotiazida
+1560,Losartana
+1561,Protetor Solar
+1561,Repelente
+1562,Losartana
+1563,Neosaldina
+1564,Dexclorfeniramina
+1565,Cefalexina
+1565,Dipirona
+1566,Cetirizina
+1566,Hidratante
+1567,Hidroclorotiazida
+1567,Losartana
+1568,Acido Folico
+1568,Azitromicina
+1568,Complexo B
+1568,Dorflex
+1569,Losartana
+1570,Naldecon
+1570,Vitamina C
+1571,Benegrip
+1571,Paracetamol
+1571,Vitamina C
+1572,Ciprofloxacino
+1572,Creatina
+1572,Ibuprofeno
+1573,Acido Folico
+1573,Alcool em Gel
+1573,Polivitaminico
+1573,Vitamina B12
+1574,Coristina
+1574,Vitamina C
+1575,Protetor Solar
+1575,Repelente
+1576,Coristina
+1576,Vitamina C
+1577,Cefalexina
+1577,Sabonete Facial
+1577,Sinutab
+1578,Benegrip
+1578,Paracetamol
+1578,Vitamina C
+1579,Protetor Solar
+1579,Repelente
+1580,Resfenol
+1580,Vitamina C
+1581,Paracetamol
+1581,Resfenol
+1581,Vitamina C
+1582,Creme Dental
+1583,Resfenol
+1584,Creme Dental
+1585,Zolpidem
+1586,Protetor Solar
+1586,Repelente
+1587,Protetor Solar
+1587,Repelente
+1588,Alcool em Gel
+1588,Coristina
+1588,Neosaldina
+1589,Clonazepam
+1590,Ciprofloxacino
+1590,Diclofenaco
+1590,Hidroclorotiazida
+1591,Acido Folico
+1591,Cetoprofeno
+1591,Coristina
+1591,Loratadina
+1592,Protetor Solar
+1592,Repelente
+1593,Melatonina
+1593,Zolpidem
+1594,Desodorante
+1594,Fio Dental
+1595,Protetor Solar
+1595,Repelente
+1596,Diazepam
+1596,Melatonina
+1597,Complexo B
+1597,Dexclorfeniramina
+1598,Desloratadina
+1598,Hidratante
+1599,Zolpidem
+1600,Diazepam
+1601,Captopril
+1601,Enalapril
+1601,Hidratante
+1602,Losartana
+1603,Dipirona
+1604,Protetor Solar
+1604,Repelente
+1605,Losartana
+1606,Repelente
+1606,Sabonete Facial
+1607,Atenolol
+1607,Sabonete Facial
+1607,Vick Xarope
+1607,Vitamina B12
+1608,Cetirizina
+1609,Cetirizina
+1609,Hidratante
+1610,Benegrip
+1610,Vitamina C
+1611,Captopril
+1611,Ibuprofeno
+1611,Sinutab
+1612,Dexclorfeniramina
+1612,Sabonete Facial
+1612,Sulfametoxazol
+1613,Ciprofloxacino
+1613,Loratadina
+1613,Omega 3
+1613,Sinutab
+1614,Sinutab
+1614,Vitamina C
+1615,Anlodipino
+1615,Calcio
+1615,Sertralina
+1616,Coristina
+1616,Desloratadina
+1616,Diclofenaco
+1617,Losartana
+1618,Hidroclorotiazida
+1618,Losartana
+1619,Paracetamol
+1619,Resfenol
+1619,Vitamina C
+1620,Protetor Solar
+1620,Repelente
+1621,Anlodipino
+1621,Diclofenaco
+1621,Losartana
+1622,Anlodipino
+1623,Creme Dental
+1624,Naldecon
+1624,Paracetamol
+1624,Vitamina C
+1625,Fio Dental
+1625,Melatonina
+1626,Paracetamol
+1626,Resfenol
+1626,Vitamina C
+1627,Hidroclorotiazida
+1627,Losartana
+1628,Alprazolam
+1629,Desodorante
+1629,Fio Dental
+1629,Sabonete
+1630,Protetor Solar
+1630,Repelente
+1631,Diazepam
+1632,Cetirizina
+1632,Hidratante
+1633,Losartana
+1634,Creme Dental
+1634,Fio Dental
+1634,Shampoo
+1635,Fluoxetina
+1635,Losartana
+1635,Paracetamol
+1635,Vitamina B12
+1636,Azitromicina
+1636,Cetoprofeno
+1636,Magnesio
+1636,Shampoo
+1637,Aspirina
+1637,Dexclorfeniramina
+1637,Fexofenadina
+1638,Magnesio
+1639,Cetirizina
+1639,Hidratante
+1640,Captopril
+1640,Repelente
+1641,Coristina
+1641,Paracetamol
+1641,Vitamina C
+1642,Zolpidem
+1643,Protetor Solar
+1643,Repelente
+1644,Atenolol
+1645,Desloratadina
+1645,Hidratante
+1646,Cetirizina
+1646,Hidratante
+1647,Alcool em Gel
+1647,Amoxicilina
+1647,Colageno
+1647,Melatonina
+1648,Captopril
+1648,Complexo B
+1648,Paracetamol
+1649,Alcool em Gel
+1649,Complexo B
+1649,Loratadina
+1650,Protetor Solar
+1650,Repelente
+1651,Paracetamol
+1651,Resfenol
+1651,Vitamina C
+1652,Hidratante
+1652,Sertralina
+1653,Losartana
+1654,Acido Folico
+1654,Cetoprofeno
+1654,Sulfametoxazol
+1655,Zolpidem
+1656,Hidroclorotiazida
+1656,Losartana
+1657,Calcio
+1657,Protetor Solar
+1658,Clonazepam
+1659,Sabonete
+1659,Shampoo
+1660,Benegrip
+1660,Paracetamol
+1660,Vitamina C
+1661,Benegrip
+1661,Paracetamol
+1661,Vitamina C
+1662,Dorflex
+1662,Sabonete
+1663,Diclofenaco
+1663,Omega 3
+1664,Cetirizina
+1664,Hidratante
+1665,Sinutab
+1665,Vitamina C
+1666,Hidroclorotiazida
+1666,Losartana
+1667,Paracetamol
+1667,Resfenol
+1667,Vitamina C
+1668,Loratadina
+1668,Sabonete Facial
+1668,Vitamina D
+1669,Hidratante
+1669,Loratadina
+1670,Alcool em Gel
+1671,Resfenol
+1671,Vitamina C
+1672,Hidroclorotiazida
+1672,Losartana
+1673,Hidroclorotiazida
+1673,Losartana
+1674,Protetor Solar
+1674,Repelente
+1675,Losartana
+1676,Protetor Solar
+1676,Repelente
+1677,Resfenol
+1677,Vitamina C
+1678,Nimesulida
+1679,Anlodipino
+1679,Atenolol
+1679,Hidroclorotiazida
+1679,Naproxeno
+1680,Hidratante
+1680,Loratadina
+1681,Losartana
+1682,Protetor Solar
+1682,Repelente
+1683,Creme Dental
+1683,Sabonete
+1684,Benegrip
+1684,Vitamina C
+1685,Benegrip
+1685,Vitamina C
+1686,Clonazepam
+1686,Melatonina
+1687,Cetirizina
+1687,Hidratante
+1688,Alprazolam
+1689,Protetor Solar
+1689,Repelente
+1690,Cetoprofeno
+1690,Vitamina C
+1691,Protetor Solar
+1691,Repelente
+1692,Benegrip
+1692,Vitamina C
+1693,Protetor Solar
+1693,Repelente
+1694,Protetor Solar
+1694,Repelente
+1695,Creatina
+1695,Paracetamol
+1696,Benegrip
+1696,Vitamina C
+1697,Coristina
+1697,Sabonete Facial
+1698,Hidroclorotiazida
+1698,Losartana
+1699,Naldecon
+1699,Paracetamol
+1699,Vitamina C
+1700,Creme Dental
+1700,Shampoo
+1701,Resfenol
+1701,Vitamina C
+1702,Coristina
+1702,Vitamina C
+1703,Protetor Solar
+1703,Repelente
+1704,Protetor Solar
+1704,Repelente
+1705,Cetirizina
+1705,Hidratante
+1706,Cetirizina
+1706,Hidratante
+1707,Atenolol
+1707,Captopril
+1707,Creme Dental
+1707,Hidroclorotiazida
+1708,Desodorante
+1708,Sabonete
+1709,Sulfametoxazol
+1710,Protetor Solar
+1710,Repelente
+1711,Protetor Solar
+1711,Repelente
+1712,Sinutab
+1712,Vitamina C
+1713,Naldecon
+1713,Paracetamol
+1713,Vitamina C
+1714,Fio Dental
+1714,Sabonete
+1715,Desodorante
+1715,Sabonete
+1716,Clonazepam
+1717,Naldecon
+1717,Vitamina C
+1718,Protetor Solar
+1718,Repelente
+1719,Protetor Solar
+1719,Repelente
+1720,Dexclorfeniramina
+1720,Neosaldina
+1720,Shampoo
+1720,Sinutab
+1721,Protetor Solar
+1721,Repelente
+1722,Amoxicilina
+1722,Fexofenadina
+1722,Losartana
+1723,Protetor Solar
+1723,Repelente
+1724,Melatonina
+1725,Alprazolam
+1726,Cetirizina
+1726,Hidratante
+1727,Resfenol
+1727,Vitamina C
+1728,Coristina
+1728,Paracetamol
+1728,Vitamina C
+1729,Complexo B
+1729,Sabonete Facial
+1730,Protetor Solar
+1730,Repelente
+1731,Resfenol
+1731,Vitamina C
+1732,Dorflex
+1733,Desloratadina
+1733,Hidratante
+1734,Dipirona
+1735,Cetirizina
+1735,Hidratante
+1736,Benegrip
+1736,Paracetamol
+1737,Paracetamol
+1737,Sinutab
+1737,Vitamina C
+1738,Hidroclorotiazida
+1738,Losartana
+1739,Hidratante
+1740,Melatonina
+1740,Zolpidem
+1741,Clonazepam
+1741,Melatonina
+1742,Ibuprofeno
+1743,Hidratante
+1743,Loratadina
+1744,Diclofenaco
+1744,Nimesulida
+1745,Hidratante
+1745,Loratadina
+1746,Protetor Solar
+1746,Repelente
+1747,Aspirina
+1747,Fluoxetina
+1748,Cetirizina
+1748,Hidratante
+1749,Clonazepam
+1750,Zolpidem
+1751,Desodorante
+1752,Naldecon
+1752,Vitamina C
+1753,Sinutab
+1753,Vitamina C
+1754,Protetor Solar
+1754,Repelente
+1755,Resfenol
+1755,Vitamina C
+1756,Protetor Solar
+1756,Repelente
+1757,Desodorante
+1757,Fio Dental
+1758,Naldecon
+1758,Vitamina C
+1759,Benegrip
+1759,Complexo B
+1759,Coristina
+1759,Vitamina D
+1760,Dipirona
+1761,Shampoo
+1762,Paracetamol
+1762,Resfenol
+1762,Vitamina C
+1763,Losartana
+1764,Losartana
+1765,Hidroclorotiazida
+1765,Losartana
+1766,Losartana
+1767,Benegrip
+1767,Vitamina C
+1768,Naproxeno
+1769,Protetor Solar
+1769,Repelente
+1770,Fexofenadina
+1770,Magnesio
+1770,Naldecon
+1771,Losartana
+1772,Desloratadina
+1772,Hidratante
+1773,Resfenol
+1774,Losartana
+1775,Paracetamol
+1775,Resfenol
+1775,Vitamina C
+1776,Fluoxetina
+1777,Protetor Solar
+1777,Repelente
+1778,Resfenol
+1778,Vitamina C
+1779,Ciprofloxacino
+1779,Losartana
+1779,Shampoo
+1780,Desloratadina
+1780,Hidratante
+1781,Hidroclorotiazida
+1781,Losartana
+1782,Paracetamol
+1782,Resfenol
+1782,Vitamina C
+1783,Protetor Solar
+1783,Repelente
+1784,Anlodipino
+1784,Captopril
+1785,Hidroclorotiazida
+1785,Losartana
+1786,Complexo B
+1786,Melatonina
+1786,Sulfametoxazol
+1786,Vitamina C
+1787,Hidroclorotiazida
+1787,Losartana
+1788,Cefalexina
+1788,Colageno
+1789,Zolpidem
+1790,Losartana
+1791,Dipirona
+1791,Fexofenadina
+1791,Polivitaminico
+1791,Vick Xarope
+1792,Calcio
+1792,Colageno
+1793,Fio Dental
+1793,Shampoo
+1794,Cetirizina
+1794,Hidratante
+1795,Protetor Solar
+1795,Repelente
+1796,Cetirizina
+1796,Hidratante
+1797,Amoxicilina
+1797,Complexo B
+1798,Hidroclorotiazida
+1798,Losartana
+1799,Desodorante
+1799,Loratadina
+1800,Atenolol
+1801,Protetor Solar
+1801,Repelente
+1802,Dexclorfeniramina
+1802,Resfenol
+1802,Sinutab
+1802,Vitamina D
+1803,Cefalexina
+1803,Diclofenaco
+1803,Sulfametoxazol
+1804,Protetor Solar
+1804,Repelente
+1805,Aspirina
+1805,Magnesio
+1806,Resfenol
+1806,Vitamina C
+1807,Desloratadina
+1807,Hidratante
+1808,Captopril
+1809,Cetirizina
+1809,Hidratante
+1810,Hidratante
+1810,Loratadina
+1811,Creme Dental
+1811,Hidratante
+1812,Coristina
+1812,Paracetamol
+1812,Vitamina C
+1813,Resfenol
+1813,Vitamina C
+1814,Paracetamol
+1814,Resfenol
+1814,Vitamina C
+1815,Alcool em Gel
+1815,Hidratante
+1815,Naproxeno
+1815,Neosaldina
+1816,Coristina
+1816,Enalapril
+1817,Coristina
+1817,Paracetamol
+1817,Vitamina C
+1818,Fio Dental
+1818,Sabonete
+1819,Amitriptilina
+1819,Hidroclorotiazida
+1819,Vitamina D
+1820,Azitromicina
+1820,Calcio
+1820,Resfenol
+1821,Sinutab
+1821,Vitamina C
+1822,Hidroclorotiazida
+1822,Losartana
+1823,Creme Dental
+1823,Fio Dental
+1824,Naldecon
+1824,Vitamina C
+1825,Naldecon
+1825,Vitamina C
+1826,Diazepam
+1826,Melatonina
+1827,Protetor Solar
+1827,Repelente
+1828,Desodorante
+1828,Shampoo
+1829,Resfenol
+1830,Paracetamol
+1830,Polivitaminico
+1831,Creme Dental
+1831,Sabonete
+1832,Coristina
+1832,Paracetamol
+1832,Vitamina C
+1833,Acido Folico
+1833,Dexclorfeniramina
+1834,Paracetamol
+1834,Resfenol
+1834,Vitamina C
+1835,Cetirizina
+1835,Hidratante
+1836,Azitromicina
+1837,Creme Dental
+1838,Paracetamol
+1838,Resfenol
+1838,Vitamina C
+1839,Resfenol
+1839,Vitamina C
+1840,Sinutab
+1840,Vitamina C
+1841,Sabonete
+1842,Cetirizina
+1842,Hidratante
+1843,Resfenol
+1843,Vitamina C
+1844,Protetor Solar
+1844,Repelente
+1845,Amoxicilina
+1845,Desodorante
+1846,Cetirizina
+1846,Paracetamol
+1846,Shampoo
+1847,Hidratante
+1847,Loratadina
+1848,Resfenol
+1848,Vitamina C
+1849,Benegrip
+1849,Vitamina C
+1850,Fexofenadina
+1850,Hidratante
+1850,Loratadina
+1851,Calcio
+1851,Coristina
+1851,Dexclorfeniramina
+1851,Vitamina C
+1852,Desodorante
+1852,Vitamina C
+1853,Hidratante
+1853,Loratadina
+1854,Azitromicina
+1855,Losartana
+1856,Hidroclorotiazida
+1856,Losartana
+1857,Protetor Solar
+1857,Repelente
+1858,Creme Dental
+1858,Shampoo
+1859,Losartana
+1860,Resfenol
+1860,Vitamina C
+1861,Hidratante
+1861,Vick Xarope
+1862,Azitromicina
+1862,Coristina
+1863,Resfenol
+1863,Vitamina C
+1864,Naldecon
+1864,Vitamina C
+1865,Cetoprofeno
+1865,Complexo B
+1865,Naldecon
+1865,Protetor Solar
+1866,Desodorante
+1866,Sabonete
+1867,Hidroclorotiazida
+1867,Losartana
+1868,Protetor Solar
+1868,Repelente
+1869,Coristina
+1869,Paracetamol
+1869,Vitamina C
+1870,Melatonina
+1870,Zolpidem
+1871,Resfenol
+1871,Vitamina C
+1872,Diazepam
+1873,Hidratante
+1873,Naldecon
+1873,Vitamina D
+1874,Desodorante
+1874,Fio Dental
+1874,Shampoo
+1875,Coristina
+1875,Vitamina C
+1876,Hidroclorotiazida
+1876,Losartana
+1877,Hidroclorotiazida
+1877,Losartana
+1878,Naldecon
+1878,Paracetamol
+1878,Vitamina C
+1879,Creme Dental
+1879,Omega 3
+1880,Fexofenadina
+1880,Resfenol
+1880,Vitamina C
+1881,Losartana
+1882,Losartana
+1883,Coristina
+1883,Vitamina C
+1884,Creme Dental
+1884,Sabonete
+1885,Captopril
+1885,Polivitaminico
+1885,Repelente
+1886,Protetor Solar
+1886,Repelente
+1887,Coristina
+1887,Paracetamol
+1887,Vitamina C
+1888,Alprazolam
+1889,Losartana
+1890,Desloratadina
+1890,Hidratante
+1891,Vick Xarope
+1892,Creme Dental
+1892,Fio Dental
+1893,Benegrip
+1893,Vitamina C
+1894,Protetor Solar
+1894,Repelente
+1895,Protetor Solar
+1895,Repelente
+1896,Protetor Solar
+1896,Repelente
+1897,Hidroclorotiazida
+1897,Losartana
+1898,Paracetamol
+1898,Resfenol
+1898,Vitamina C
+1899,Naldecon
+1899,Vitamina C
+1900,Desloratadina
+1900,Hidratante
+1901,Benegrip
+1901,Paracetamol
+1901,Vitamina C
+1902,Fio Dental
+1903,Coristina
+1903,Vitamina C
+1904,Hidroclorotiazida
+1904,Losartana
+1905,Fio Dental
+1905,Ibuprofeno
+1906,Creme Dental
+1906,Fio Dental
+1907,Benegrip
+1907,Resfenol
+1908,Diclofenaco
+1908,Ibuprofeno
+1908,Sabonete
+1909,Anlodipino
+1909,Creatina
+1910,Fio Dental
+1911,Creme Dental
+1911,Fio Dental
+1911,Sabonete
+1912,Acido Folico
+1913,Hidroclorotiazida
+1913,Losartana
+1914,Hidroclorotiazida
+1914,Losartana
+1915,Benegrip
+1915,Paracetamol
+1915,Vitamina C
+1916,Captopril
+1916,Dipirona
+1916,Ibuprofeno
+1916,Magnesio
+1917,Desloratadina
+1917,Melatonina
+1918,Losartana
+1919,Protetor Solar
+1919,Repelente
+1920,Losartana
+1921,Hidratante
+1921,Loratadina
+1922,Protetor Solar
+1922,Repelente
+1923,Ciprofloxacino
+1923,Desodorante
+1923,Losartana
+1923,Vitamina C
+1924,Azitromicina
+1924,Naldecon
+1925,Diazepam
+1925,Melatonina
+1926,Anlodipino
+1926,Naproxeno
+1926,Neosaldina
+1926,Protetor Solar
+1927,Diclofenaco
+1927,Paracetamol
+1927,Protetor Solar
+1928,Benegrip
+1928,Vitamina C
+1929,Protetor Solar
+1929,Repelente
+1930,Benegrip
+1930,Vitamina C
+1931,Coristina
+1931,Vitamina C
+1932,Dipirona
+1933,Losartana
+1934,Protetor Solar
+1934,Repelente
+1935,Alprazolam
+1935,Melatonina
+1936,Clonazepam
+1937,Sulfametoxazol
+1938,Losartana
+1939,Losartana
+1940,Fio Dental
+1940,Losartana
+1941,Coristina
+1941,Vitamina C
+1942,Paracetamol
+1942,Sinutab
+1942,Vitamina C
+1943,Creme Dental
+1943,Desodorante
+1943,Shampoo
+1944,Diazepam
+1944,Melatonina
+1945,Clonazepam
+1945,Melatonina
+1946,Protetor Solar
+1946,Repelente
+1947,Diazepam
+1948,Losartana
+1949,Losartana
+1950,Amoxicilina
+1950,Calcio
+1950,Coristina
+1950,Resfenol
+1951,Fexofenadina
+1952,Atenolol
+1952,Creme Dental
+1952,Omega 3
+1952,Sertralina
+1953,Naldecon
+1953,Vitamina C
+1954,Resfenol
+1954,Vitamina C
+1955,Losartana
+1956,Losartana
+1957,Benegrip
+1957,Vitamina C
+1958,Amitriptilina
+1958,Azitromicina
+1958,Sertralina
+1959,Amoxicilina
+1959,Cetoprofeno
+1959,Loratadina
+1959,Shampoo
+1960,Protetor Solar
+1960,Repelente
+1961,Losartana
+1962,Cetirizina
+1962,Hidratante
+1963,Cetirizina
+1963,Diclofenaco
+1964,Creme Dental
+1965,Ciprofloxacino
+1966,Coristina
+1966,Vitamina C
+1967,Hidroclorotiazida
+1967,Losartana
+1968,Cetirizina
+1968,Hidratante
+1969,Cetirizina
+1969,Hidratante
+1970,Desloratadina
+1970,Hidratante
+1971,Paracetamol
+1971,Resfenol
+1971,Vitamina C
+1972,Diazepam
+1973,Desodorante
+1973,Fio Dental
+1973,Shampoo
+1974,Protetor Solar
+1974,Repelente
+1975,Sertralina
+1976,Amitriptilina
+1976,Anlodipino
+1976,Colageno
+1976,Ibuprofeno
+1977,Calcio
+1977,Complexo B
+1977,Omega 3
+1977,Vitamina B12
+1978,Hidroclorotiazida
+1978,Losartana
+1979,Coristina
+1979,Vitamina C
+1980,Creme Dental
+1980,Fio Dental
+1981,Sabonete
+1981,Shampoo
+1982,Creme Dental
+1982,Shampoo
+1983,Naproxeno
+1984,Protetor Solar
+1984,Repelente
+1985,Losartana
+1986,Creme Dental
+1986,Desodorante
+1987,Diazepam
+1987,Melatonina
+1988,Creme Dental
+1988,Desodorante
+1988,Sabonete
+1989,Protetor Solar
+1989,Repelente
+1990,Resfenol
+1990,Vitamina C
+1991,Creme Dental
+1991,Fio Dental
+1992,Diazepam
+1992,Melatonina
+1993,Complexo B
+1993,Sulfametoxazol
+1994,Ciprofloxacino
+1994,Creme Dental
+1994,Repelente
+1994,Sertralina
+1995,Calcio
+1995,Vitamina B12
+1996,Clonazepam
+1997,Creme Dental
+1997,Desodorante
+1998,Naldecon
+1998,Paracetamol
+1998,Vitamina C
+1999,Benegrip
+1999,Paracetamol
+1999,Vitamina C
+2000,Paracetamol
+2000,Sinutab
+2000,Vitamina C

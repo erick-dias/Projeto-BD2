@@ -1,0 +1,31 @@
+support,itemsets,tamanho
+0.0445,Benegrip,1
+0.0425,Cetirizina,1
+0.0535,Coristina,1
+0.058,Creme Dental,1
+0.0385,Desloratadina,1
+0.0505,Desodorante,1
+0.0505,Fio Dental,1
+0.093,Hidratante,1
+0.087,Hidroclorotiazida,1
+0.034,Loratadina,1
+0.1615,Losartana,1
+0.038,Melatonina,1
+0.052,Naldecon,1
+0.0975,Paracetamol,1
+0.132,Protetor Solar,1
+0.1295,Repelente,1
+0.057,Resfenol,1
+0.059,Sabonete,1
+0.067,Shampoo,1
+0.049,Sinutab,1
+0.2085,Vitamina C,1
+0.037,"Benegrip, Vitamina C",2
+0.0325,"Cetirizina, Hidratante",2
+0.043,"Coristina, Vitamina C",2
+0.073,"Hidroclorotiazida, Losartana",2
+0.0365,"Naldecon, Vitamina C",2
+0.0875,"Paracetamol, Vitamina C",2
+0.121,"Protetor Solar, Repelente",2
+0.047,"Resfenol, Vitamina C",2
+0.038,"Sinutab, Vitamina C",2
